@@ -2,15 +2,15 @@
 <!DOCTYPE focus-model [
 ]>
 <!--Demonstration application for shopping and shipping restrictions added--><focus-model auxDataFilesFolder="" classifyAttributesEnabled="false" frea_ai_smart_comment="" inputOutput="false" manual="true">
-    <model-identification modelTag="@git_check @1.2.1 @git_check_gitCheck @TOReg">
+    <model-identification modelTag="@git_check @1.2.2 @git_check_gitCheck @TOReg">
         <model-identification-field name="Application Name" partOfTag="true" value="git_check"/>
-        <model-identification-field name="Application code version #" partOfTag="true" value="1.2.1"/>
+        <model-identification-field name="Application code version #" partOfTag="true" value="1.2.2"/>
         <model-identification-field name="Application Function" partOfTag="true" value="git_check_gitCheck"/>
         <model-identification-field name="Updated Reason" partOfTag="false" value="New Model"/>
         <model-identification-field name="Created By" partOfTag="false" value="goutamrao@in.ibm.com"/>
         <model-identification-field name="Created Date and Time" partOfTag="false" value="19 Jun 2019 14:28:53"/>
         <model-identification-field name="Updated By" partOfTag="false" value="harsha.vardhan5"/>
-        <model-identification-field name="Updated Date and Time" partOfTag="false" value="07 Dec 2026 09:16:54"/>
+        <model-identification-field name="Updated Date and Time" partOfTag="false" value="07 Dec 2026 09:20:54"/>
         <model-identification-field name="Application Sub Function" partOfTag="true" value="TOReg"/>
         <model-identification-field name="Test Stage" partOfTag="false" value=""/>
         <model-identification-field name="Criticality" partOfTag="false" value=""/>
@@ -21,35 +21,35 @@
         <model-identification-field name="Git Comments" partOfTag="false" value=""/>
         <model-identification-field name="Use attribute pool" partOfTag="false" value="true"/>
     </model-identification>
-    <attribute attr_class="NONE" dependencies="false" description="Combines two concepts: whether an item is valid, and whether a valid item is in stock." group="" iotype="NEITHER" name="ItemStockStatus" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@git_check @1.2.1 @git_check_gitCheck @TOReg" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+    <attribute attr_class="NONE" dependencies="false" description="Combines two concepts: whether an item is valid, and whether a valid item is in stock." group="" iotype="NEITHER" name="ItemStockStatus" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@git_check @1.2.2 @git_check_gitCheck @TOReg" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
         <value description="A valid item that is in stock" name="validInStock" neg-value="false" weight="1"/>
         <value description="A valid item that is not in stock." name="validOutOfStock" neg-value="false" weight="1"/>
         <value description="Item is not valid." name="invalid" neg-value="true" weight="1"/>
     </attribute>
-    <attribute attr_class="NONE" dependencies="false" description="True if item is subject to export regulations" group="" iotype="NEITHER" name="ItemIsExportControlled" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@git_check @1.2.1 @git_check_gitCheck @TOReg" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="BOOLEAN">
+    <attribute attr_class="NONE" dependencies="false" description="True if item is subject to export regulations" group="" iotype="NEITHER" name="ItemIsExportControlled" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@git_check @1.2.2 @git_check_gitCheck @TOReg" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="BOOLEAN">
         <value name="true" neg-value="false" weight="1"/>
         <value name="false" neg-value="false" weight="1"/>
     </attribute>
-    <attribute attr_class="NONE" dependencies="false" description="Whether the item is shipping to a foreign country. Using a string instead of a boolean because I expect the values will change." group="" iotype="NEITHER" name="OrderShippingDestination" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@git_check @1.2.1 @git_check_gitCheck @TOReg" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+    <attribute attr_class="NONE" dependencies="false" description="Whether the item is shipping to a foreign country. Using a string instead of a boolean because I expect the values will change." group="" iotype="NEITHER" name="OrderShippingDestination" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@git_check @1.2.2 @git_check_gitCheck @TOReg" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
         <value description="The order is shipping domestically." name="domestic" neg-value="false" weight="1"/>
         <value description="The order is shipping to another country" name="foreign" neg-value="false" weight="1"/>
     </attribute>
-    <attribute attr_class="NONE" dependencies="false" description="Which pricing scheme is used for this order." group="" iotype="NEITHER" name="OrderPricingScheme" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@git_check @1.2.1 @git_check_gitCheck @TOReg" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+    <attribute attr_class="NONE" dependencies="false" description="Which pricing scheme is used for this order." group="" iotype="NEITHER" name="OrderPricingScheme" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@git_check @1.2.2 @git_check_gitCheck @TOReg" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
         <value description="Use pricing scheme 1." name="scheme1" neg-value="false" weight="1"/>
         <value description="Use pricing scheme 2." name="scheme2" neg-value="false" weight="1"/>
         <value description="Use pricing scheme 3." name="scheme3" neg-value="false" weight="1"/>
     </attribute>
-    <attribute attr_class="NONE" dependencies="false" description="What is the desired delivery timeframe?" group="" iotype="NEITHER" name="OrderDeliveryTimeframe" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@git_check @1.2.1 @git_check_gitCheck @TOReg" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+    <attribute attr_class="NONE" dependencies="false" description="What is the desired delivery timeframe?" group="" iotype="NEITHER" name="OrderDeliveryTimeframe" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@git_check @1.2.2 @git_check_gitCheck @TOReg" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
         <value description="Expedited delivery." name="immediate" neg-value="false" weight="1"/>
         <value description="Delivery within one week." name="oneWeek" neg-value="false" weight="1"/>
         <value description="Delivery within one month." name="oneMonth" neg-value="false" weight="1"/>
     </attribute>
-    <attribute attr_class="NONE" dependencies="false" description="User's selection for means of shipping." group="" iotype="NEITHER" name="OrderShipping" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@git_check @1.2.1 @git_check_gitCheck @TOReg" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+    <attribute attr_class="NONE" dependencies="false" description="User's selection for means of shipping." group="" iotype="NEITHER" name="OrderShipping" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@git_check @1.2.2 @git_check_gitCheck @TOReg" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
         <value description="Ship by a ground carrier." name="ground" neg-value="false" weight="1"/>
         <value description="Ship by sea carrier." name="sea" neg-value="false" weight="1"/>
         <value description="Ship by air carrier." name="air" neg-value="false" weight="1"/>
     </attribute>
-    <attribute attr_class="NONE" dependencies="false" description="Result of customer credit check." group="" iotype="NEITHER" name="CustomerCreditStatus" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@git_check @1.2.1 @git_check_gitCheck @TOReg" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+    <attribute attr_class="NONE" dependencies="false" description="Result of customer credit check." group="" iotype="NEITHER" name="CustomerCreditStatus" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@git_check @1.2.2 @git_check_gitCheck @TOReg" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
         <value description="Purchase payment was approved." name="approved" neg-value="false" weight="1"/>
         <value description="Purchase payment was denied." name="denied" neg-value="true" weight="1"/>
         <value description="Error in payment validation is treated as denial." name="unknown" neg-value="true" weight="1"/>
