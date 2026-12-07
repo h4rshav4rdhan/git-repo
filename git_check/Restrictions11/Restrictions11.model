@@ -10,7 +10,7 @@
         <model-identification-field name="Created By" partOfTag="false" value="goutamrao@in.ibm.com"/>
         <model-identification-field name="Created Date and Time" partOfTag="false" value="19 Jun 2019 14:28:53"/>
         <model-identification-field name="Updated By" partOfTag="false" value="harsha.vardhan5"/>
-        <model-identification-field name="Updated Date and Time" partOfTag="false" value="07 Dec 2026 09:22:44"/>
+        <model-identification-field name="Updated Date and Time" partOfTag="false" value="07 Dec 2026 09:22:57"/>
         <model-identification-field name="Application Sub Function" partOfTag="true" value="TOReg"/>
         <model-identification-field name="Test Stage" partOfTag="false" value=""/>
         <model-identification-field name="Criticality" partOfTag="false" value=""/>
@@ -18,7 +18,7 @@
         <model-identification-field name="Epic" partOfTag="false" value=""/>
         <model-identification-field name="Feature" partOfTag="false" value=""/>
         <model-identification-field name="User Story" partOfTag="false" value=""/>
-        <model-identification-field name="Git Comments" partOfTag="false" value="4"/>
+        <model-identification-field name="Git Comments" partOfTag="false" value="5"/>
         <model-identification-field name="Use attribute pool" partOfTag="false" value="true"/>
     </model-identification>
     <attribute attr_class="NONE" dependencies="false" description="Combines two concepts: whether an item is valid, and whether a valid item is in stock." group="" iotype="NEITHER" name="ItemStockStatus" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@git_check @1.2.3 @git_check_gitCheck @TOReg" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
