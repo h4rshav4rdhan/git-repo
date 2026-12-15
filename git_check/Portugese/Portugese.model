@@ -10,7 +10,7 @@
         <model-identification-field name="Created By" partOfTag="false" value="rgtmp_devapriya.pal"/>
         <model-identification-field name="Created Date and Time" partOfTag="false" value="20 Mar 2026 05:56:43"/>
         <model-identification-field name="Updated By" partOfTag="false" value="harsha.vardhan5"/>
-        <model-identification-field name="Updated Date and Time" partOfTag="false" value="15 Dec 2026 11:05:36"/>
+        <model-identification-field name="Updated Date and Time" partOfTag="false" value="15 Dec 2026 11:12:48"/>
         <model-identification-field name="Application Sub Function" partOfTag="true" value="GenAI_generated"/>
         <model-identification-field name="Test Stage" partOfTag="false" value=""/>
         <model-identification-field name="Criticality" partOfTag="false" value=""/>
@@ -352,13 +352,39 @@
             </coverage-req>
         </coverage-reqs-set>
     </neg-coverage-reqs-sets>
+    <focus-ctd-decoration decorationName="Web" decorationType="cucumberDecoration" isActiveDecoration="true">
+        <focus-ctd-trigger appliance="FIRST_TEST" is_or="false" name="testFF" negative="false" suppressNewLine="false" triggerType="Feature">
+            <focus-ctd-single-template>
+                <focus-ctd-template text="testFF"/>
+            </focus-ctd-single-template>
+        </focus-ctd-trigger>
+        <focus-ctd-trigger appliance="ALWAYS" is_or="false" name="s1" negative="false" suppressNewLine="false" triggerType="Scenario">
+            <requirement ID="Portugese_1"/>
+            <focus-ctd-single-template>
+                <focus-ctd-template text="sdfsf"/>
+            </focus-ctd-single-template>
+        </focus-ctd-trigger>
+        <focus-ctd-trigger appliance="ALWAYS" is_or="false" name="step2" negative="false" suppressNewLine="false" triggerType="Steps">
+            <focus-ctd-cucumber-steps-template>
+                <cucumber-step actionName="mouseHover" additionalInfo="" category="ElementClickCategory" stepType="Given">
+                    <focus-ctd-template text="I mouse hover on &quot;gsdgfdgd&quot;"/>
+                    <actionParameter data="&quot;gsdgfdgd&quot;" dataSource="Literal"/>
+                </cucumber-step>
+            </focus-ctd-cucumber-steps-template>
+        </focus-ctd-trigger>
+        <focus-ctd-trigger appliance="ALWAYS" is_or="false" name="tset" negative="false" suppressNewLine="false" triggerType="Comments">
+            <focus-ctd-single-template>
+                <focus-ctd-template text="#fsdgsgdfgd"/>
+            </focus-ctd-single-template>
+        </focus-ctd-trigger>
+    </focus-ctd-decoration>
     <focus-ctd-decoration decorationName="DefaultTestCaseNameDecoration" decorationType="testCaseName" isActiveDecoration="false"/>
     <focus-ctd-decoration decorationName="DefaultFreeStyleDecoration" decorationType="freeStyle" isActiveDecoration="false"/>
     <focus-ctd-decoration decorationName="DefaultCucumberDecoration" decorationType="cucumberDecoration" isActiveDecoration="false"/>
-    <focus-ctd-decoration decorationName="DefaultStructuredDecoration" decorationType="structuredDecoration" isActiveDecoration="true">
+    <focus-ctd-decoration decorationName="DefaultStructuredDecoration" decorationType="structuredDecoration" isActiveDecoration="false">
         <focus-ctd-trigger appliance="ALWAYS" is_or="false" name="test case id-1" negative="false" suppressNewLine="false" triggerType="TEST_CASE_ID">
             <focus-ctd-single-template>
-                <focus-ctd-template text="TC1"/>
+                <focus-ctd-template text="TC-GITCHE-040GZ9F7"/>
             </focus-ctd-single-template>
             <focus-ctd-cond attribute="invoice_type" operation="Equals">
                 <focus-ctd-cond-val value="received"/>
@@ -621,7 +647,7 @@
         </focus-ctd-trigger>
         <focus-ctd-trigger appliance="ALWAYS" is_or="false" name="test case id-2" negative="false" suppressNewLine="false" triggerType="TEST_CASE_ID">
             <focus-ctd-single-template>
-                <focus-ctd-template text="TC2"/>
+                <focus-ctd-template text="TC-GITCHE-81EOB97F"/>
             </focus-ctd-single-template>
             <focus-ctd-cond attribute="invoice_type" operation="Equals">
                 <focus-ctd-cond-val value="received"/>
@@ -888,7 +914,7 @@
         </focus-ctd-trigger>
         <focus-ctd-trigger appliance="ALWAYS" is_or="false" name="test case id-3" negative="false" suppressNewLine="false" triggerType="TEST_CASE_ID">
             <focus-ctd-single-template>
-                <focus-ctd-template text="TC3"/>
+                <focus-ctd-template text="TC-GITCHE-C7DFY4OO"/>
             </focus-ctd-single-template>
             <focus-ctd-cond attribute="invoice_type" operation="Equals">
                 <focus-ctd-cond-val value="received"/>
@@ -1152,7 +1178,7 @@
         </focus-ctd-trigger>
         <focus-ctd-trigger appliance="ALWAYS" is_or="false" name="test case id-4" negative="false" suppressNewLine="false" triggerType="TEST_CASE_ID">
             <focus-ctd-single-template>
-                <focus-ctd-template text="TC4"/>
+                <focus-ctd-template text="TC-GITCHE-E28QM9PL"/>
             </focus-ctd-single-template>
             <focus-ctd-cond attribute="invoice_type" operation="Equals">
                 <focus-ctd-cond-val value="received"/>
@@ -1420,7 +1446,7 @@
         </focus-ctd-trigger>
         <focus-ctd-trigger appliance="ALWAYS" is_or="false" name="test case id-5" negative="false" suppressNewLine="false" triggerType="TEST_CASE_ID">
             <focus-ctd-single-template>
-                <focus-ctd-template text="TC5"/>
+                <focus-ctd-template text="TC-GITCHE-VFKJ5DL1"/>
             </focus-ctd-single-template>
             <focus-ctd-cond attribute="invoice_type" operation="Equals">
                 <focus-ctd-cond-val value="received"/>
@@ -1682,7 +1708,7 @@
         </focus-ctd-trigger>
         <focus-ctd-trigger appliance="ALWAYS" is_or="false" name="test case id-6" negative="false" suppressNewLine="false" triggerType="TEST_CASE_ID">
             <focus-ctd-single-template>
-                <focus-ctd-template text="TC6"/>
+                <focus-ctd-template text="TC-GITCHE-8H2HTH77"/>
             </focus-ctd-single-template>
             <focus-ctd-cond attribute="invoice_type" operation="Equals">
                 <focus-ctd-cond-val value="received"/>
@@ -1951,7 +1977,7 @@
         </focus-ctd-trigger>
         <focus-ctd-trigger appliance="ALWAYS" is_or="false" name="test case id-7" negative="false" suppressNewLine="false" triggerType="TEST_CASE_ID">
             <focus-ctd-single-template>
-                <focus-ctd-template text="TC7"/>
+                <focus-ctd-template text="TC-GITCHE-1S43C6XK"/>
             </focus-ctd-single-template>
             <focus-ctd-cond attribute="invoice_type" operation="Equals">
                 <focus-ctd-cond-val value="received"/>
@@ -2214,7 +2240,7 @@
         </focus-ctd-trigger>
         <focus-ctd-trigger appliance="ALWAYS" is_or="false" name="test case id-8" negative="false" suppressNewLine="false" triggerType="TEST_CASE_ID">
             <focus-ctd-single-template>
-                <focus-ctd-template text="TC8"/>
+                <focus-ctd-template text="TC-GITCHE-CSXAEVZD"/>
             </focus-ctd-single-template>
             <focus-ctd-cond attribute="invoice_type" operation="Equals">
                 <focus-ctd-cond-val value="received"/>
@@ -2477,7 +2503,7 @@
         </focus-ctd-trigger>
         <focus-ctd-trigger appliance="ALWAYS" is_or="false" name="test case id-9" negative="false" suppressNewLine="false" triggerType="TEST_CASE_ID">
             <focus-ctd-single-template>
-                <focus-ctd-template text="TC9"/>
+                <focus-ctd-template text="TC-GITCHE-WYDJEY30"/>
             </focus-ctd-single-template>
             <focus-ctd-cond attribute="invoice_type" operation="Equals">
                 <focus-ctd-cond-val value="received"/>
@@ -2738,7 +2764,7 @@
         </focus-ctd-trigger>
         <focus-ctd-trigger appliance="ALWAYS" is_or="false" name="test case id-10" negative="false" suppressNewLine="false" triggerType="TEST_CASE_ID">
             <focus-ctd-single-template>
-                <focus-ctd-template text="TC10"/>
+                <focus-ctd-template text="TC-GITCHE-KLPVDD46"/>
             </focus-ctd-single-template>
             <focus-ctd-cond attribute="invoice_type" operation="Equals">
                 <focus-ctd-cond-val value="received"/>
@@ -3001,7 +3027,7 @@
         </focus-ctd-trigger>
         <focus-ctd-trigger appliance="ALWAYS" is_or="false" name="test case id-11" negative="false" suppressNewLine="false" triggerType="TEST_CASE_ID">
             <focus-ctd-single-template>
-                <focus-ctd-template text="TC11"/>
+                <focus-ctd-template text="TC-GITCHE-SP0Y56LC"/>
             </focus-ctd-single-template>
             <focus-ctd-cond attribute="invoice_type" operation="Equals">
                 <focus-ctd-cond-val value="received"/>
@@ -3262,7 +3288,7 @@
         </focus-ctd-trigger>
         <focus-ctd-trigger appliance="ALWAYS" is_or="false" name="test case id-12" negative="false" suppressNewLine="false" triggerType="TEST_CASE_ID">
             <focus-ctd-single-template>
-                <focus-ctd-template text="TC12"/>
+                <focus-ctd-template text="TC-GITCHE-2CFCJYZV"/>
             </focus-ctd-single-template>
             <focus-ctd-cond attribute="invoice_type" operation="Equals">
                 <focus-ctd-cond-val value="received"/>
@@ -3523,7 +3549,7 @@
         </focus-ctd-trigger>
         <focus-ctd-trigger appliance="ALWAYS" is_or="false" name="test case id-13" negative="false" suppressNewLine="false" triggerType="TEST_CASE_ID">
             <focus-ctd-single-template>
-                <focus-ctd-template text="TC13"/>
+                <focus-ctd-template text="TC-GITCHE-YI9OSEUS"/>
             </focus-ctd-single-template>
             <focus-ctd-cond attribute="invoice_type" operation="Equals">
                 <focus-ctd-cond-val value="received"/>
@@ -3788,7 +3814,7 @@
         </focus-ctd-trigger>
         <focus-ctd-trigger appliance="ALWAYS" is_or="false" name="test case id-14" negative="false" suppressNewLine="false" triggerType="TEST_CASE_ID">
             <focus-ctd-single-template>
-                <focus-ctd-template text="TC14"/>
+                <focus-ctd-template text="TC-GITCHE-OFF6177H"/>
             </focus-ctd-single-template>
             <focus-ctd-cond attribute="invoice_type" operation="Equals">
                 <focus-ctd-cond-val value="received"/>
@@ -4052,7 +4078,7 @@
         </focus-ctd-trigger>
         <focus-ctd-trigger appliance="ALWAYS" is_or="false" name="test case id-15" negative="false" suppressNewLine="false" triggerType="TEST_CASE_ID">
             <focus-ctd-single-template>
-                <focus-ctd-template text="TC15"/>
+                <focus-ctd-template text="TC-GITCHE-C643I5RK"/>
             </focus-ctd-single-template>
             <focus-ctd-cond attribute="invoice_type" operation="Equals">
                 <focus-ctd-cond-val value="received"/>
@@ -4315,7 +4341,7 @@
         </focus-ctd-trigger>
         <focus-ctd-trigger appliance="ALWAYS" is_or="false" name="test case id-16" negative="false" suppressNewLine="false" triggerType="TEST_CASE_ID">
             <focus-ctd-single-template>
-                <focus-ctd-template text="TC16"/>
+                <focus-ctd-template text="TC-GITCHE-A25QXGMK"/>
             </focus-ctd-single-template>
             <focus-ctd-cond attribute="invoice_type" operation="Equals">
                 <focus-ctd-cond-val value="received"/>
@@ -4576,7 +4602,7 @@
         </focus-ctd-trigger>
         <focus-ctd-trigger appliance="ALWAYS" is_or="false" name="test case id-17" negative="false" suppressNewLine="false" triggerType="TEST_CASE_ID">
             <focus-ctd-single-template>
-                <focus-ctd-template text="TC17"/>
+                <focus-ctd-template text="TC-GITCHE-SMD6I15G"/>
             </focus-ctd-single-template>
             <focus-ctd-cond attribute="invoice_type" operation="Equals">
                 <focus-ctd-cond-val value="received"/>
@@ -4835,7 +4861,7 @@
         </focus-ctd-trigger>
         <focus-ctd-trigger appliance="ALWAYS" is_or="false" name="test case id-18" negative="false" suppressNewLine="false" triggerType="TEST_CASE_ID">
             <focus-ctd-single-template>
-                <focus-ctd-template text="TC18"/>
+                <focus-ctd-template text="TC-GITCHE-I2NHGMX9"/>
             </focus-ctd-single-template>
             <focus-ctd-cond attribute="invoice_type" operation="Equals">
                 <focus-ctd-cond-val value="received"/>
@@ -5100,7 +5126,7 @@
         </focus-ctd-trigger>
         <focus-ctd-trigger appliance="ALWAYS" is_or="false" name="test case id-19" negative="false" suppressNewLine="false" triggerType="TEST_CASE_ID">
             <focus-ctd-single-template>
-                <focus-ctd-template text="TC19"/>
+                <focus-ctd-template text="TC-GITCHE-DG3OJI6H"/>
             </focus-ctd-single-template>
             <focus-ctd-cond attribute="invoice_type" operation="Equals">
                 <focus-ctd-cond-val value="received"/>
@@ -5363,7 +5389,7 @@
         </focus-ctd-trigger>
         <focus-ctd-trigger appliance="ALWAYS" is_or="false" name="test case id-20" negative="false" suppressNewLine="false" triggerType="TEST_CASE_ID">
             <focus-ctd-single-template>
-                <focus-ctd-template text="TC20"/>
+                <focus-ctd-template text="TC-GITCHE-UO3ZS91Y"/>
             </focus-ctd-single-template>
             <focus-ctd-cond attribute="invoice_type" operation="Equals">
                 <focus-ctd-cond-val value="received"/>
@@ -5624,7 +5650,7 @@
         </focus-ctd-trigger>
         <focus-ctd-trigger appliance="ALWAYS" is_or="false" name="test case id-21" negative="false" suppressNewLine="false" triggerType="TEST_CASE_ID">
             <focus-ctd-single-template>
-                <focus-ctd-template text="TC21"/>
+                <focus-ctd-template text="TC-GITCHE-7OJSF3LP"/>
             </focus-ctd-single-template>
             <focus-ctd-cond attribute="invoice_type" operation="Equals">
                 <focus-ctd-cond-val value="received"/>
@@ -5887,7 +5913,7 @@
         </focus-ctd-trigger>
         <focus-ctd-trigger appliance="ALWAYS" is_or="false" name="test case id-22" negative="false" suppressNewLine="false" triggerType="TEST_CASE_ID">
             <focus-ctd-single-template>
-                <focus-ctd-template text="TC22"/>
+                <focus-ctd-template text="TC-GITCHE-4JBVZF63"/>
             </focus-ctd-single-template>
             <focus-ctd-cond attribute="invoice_type" operation="Equals">
                 <focus-ctd-cond-val value="received"/>
@@ -6148,7 +6174,7 @@
         </focus-ctd-trigger>
         <focus-ctd-trigger appliance="ALWAYS" is_or="false" name="test case id-23" negative="false" suppressNewLine="false" triggerType="TEST_CASE_ID">
             <focus-ctd-single-template>
-                <focus-ctd-template text="TC23"/>
+                <focus-ctd-template text="TC-GITCHE-M8Y69A5B"/>
             </focus-ctd-single-template>
             <focus-ctd-cond attribute="invoice_type" operation="Equals">
                 <focus-ctd-cond-val value="received"/>
@@ -6410,6 +6436,39 @@
             <focus-ctd-cond attribute="payment_file_format" operation="Equals">
                 <focus-ctd-cond-val value="mt101"/>
             </focus-ctd-cond>
+        </focus-ctd-trigger>
+        <focus-ctd-trigger appliance="ALWAYS" is_or="false" name="TEST_CASE_ID139" negative="false" suppressNewLine="false" triggerType="TEST_CASE_ID">
+            <focus-ctd-single-template>
+                <focus-ctd-template text="TC-GITCHE-AQK8V2TV"/>
+            </focus-ctd-single-template>
+        </focus-ctd-trigger>
+        <focus-ctd-trigger appliance="ALWAYS" is_or="false" name="TEST_CASE_NAME140" negative="false" suppressNewLine="false" triggerType="Test_Case_Name">
+            <focus-ctd-single-template>
+                <focus-ctd-template text=""/>
+            </focus-ctd-single-template>
+        </focus-ctd-trigger>
+        <focus-ctd-trigger appliance="ALWAYS" is_or="false" name="TEST_CASE_DESCRIPTION141" negative="false" suppressNewLine="false" triggerType="Test_Case_Description">
+            <focus-ctd-single-template>
+                <focus-ctd-template text=""/>
+            </focus-ctd-single-template>
+        </focus-ctd-trigger>
+        <focus-ctd-trigger appliance="ALWAYS" is_or="false" name="PRECONDITIONS142" negative="false" suppressNewLine="false" triggerType="Preconditions">
+            <requirement ID="Portugese_1"/>
+            <focus-ctd-single-template>
+                <focus-ctd-template text="test"/>
+            </focus-ctd-single-template>
+        </focus-ctd-trigger>
+        <focus-ctd-trigger appliance="ALWAYS" is_or="false" name="TEST_DATA143" negative="false" suppressNewLine="false" triggerType="Test_Data">
+            <focus-ctd-single-template>
+                <focus-ctd-template text=""/>
+            </focus-ctd-single-template>
+        </focus-ctd-trigger>
+        <focus-ctd-trigger appliance="ALWAYS" is_or="false" name="TEST_STEPS144" negative="false" suppressNewLine="false" triggerType="Test_Steps">
+            <focus-ctd-multiple-template>
+                <focus-ctd-multiple-template-testSteps/>
+                <focus-ctd-multiple-template-expectedResults/>
+                <focus-ctd-multiple-template-additionalInfo/>
+            </focus-ctd-multiple-template>
         </focus-ctd-trigger>
     </focus-ctd-decoration>
     <defaultParentDetails parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername=""/>
