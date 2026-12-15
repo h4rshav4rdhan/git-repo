@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE focus-model [
+]>
+<!----><focus-model auxDataFilesFolder="" classifyAttributesEnabled="false" frea_ai_smart_comment="" inputOutput="false" manual="true">
+    <model-identification modelTag="@git_check @1.0 @git_check_testing @GenAI_generated">
+        <model-identification-field name="Application Name" partOfTag="true" value="git_check"/>
+        <model-identification-field name="Application code version #" partOfTag="true" value="1.0"/>
+        <model-identification-field name="Application Function" partOfTag="true" value="git_check_testing"/>
+        <model-identification-field name="Updated Reason" partOfTag="false" value="New Model"/>
+        <model-identification-field name="Created By" partOfTag="false" value="harsha.vardhan5"/>
+        <model-identification-field name="Created Date and Time" partOfTag="false" value="06 Oct 2026 10:57:32"/>
+        <model-identification-field name="Updated By" partOfTag="false" value="harsha.vardhan5"/>
+        <model-identification-field name="Updated Date and Time" partOfTag="false" value="15 Dec 2026 11:19:32"/>
+        <model-identification-field name="Application Sub Function" partOfTag="true" value="GenAI_generated"/>
+        <model-identification-field name="Test Stage" partOfTag="false" value=""/>
+        <model-identification-field name="Criticality" partOfTag="false" value=""/>
+        <model-identification-field name="Project" partOfTag="false" value=""/>
+        <model-identification-field name="Epic" partOfTag="false" value=""/>
+        <model-identification-field name="Feature" partOfTag="false" value=""/>
+        <model-identification-field name="User Story" partOfTag="false" value=""/>
+        <model-identification-field name="Git Comments" partOfTag="false" value=""/>
+        <model-identification-field name="Use attribute pool" partOfTag="false" value="true"/>
+    </model-identification>
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="bank_name" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@git_check @1.0 @git_check_testing @GenAI_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+        <value name="bnp" neg-value="false" weight="1"/>
+        <value name="citi_bank" neg-value="false" weight="1"/>
+        <value name="commercial_international_bank" neg-value="false" weight="1"/>
+        <value name="credit_agricole" neg-value="false" weight="1"/>
+        <value name="emirates_nbd" neg-value="false" weight="1"/>
+        <value name="qnb" neg-value="false" weight="1"/>
+        <value name="not_bnp" neg-value="true" weight="1"/>
+        <value name="not_citi_bank" neg-value="true" weight="1"/>
+        <value name="not_commercial_international_bank" neg-value="true" weight="1"/>
+        <value name="not_credit_agricole" neg-value="true" weight="1"/>
+        <value name="not_emirates_nbd" neg-value="true" weight="1"/>
+        <value name="not_qnb" neg-value="true" weight="1"/>
+        <requirement ID="Portugese_6"/>
+    </attribute>
+    <negative-combination>
+        <attr-value attribute="bank_name" value="not_bnp"/>
+    </negative-combination>
+    <negative-combination>
+        <attr-value attribute="bank_name" value="not_citi_bank"/>
+    </negative-combination>
+    <negative-combination>
+        <attr-value attribute="bank_name" value="not_commercial_international_bank"/>
+    </negative-combination>
+    <negative-combination>
+        <attr-value attribute="bank_name" value="not_credit_agricole"/>
+    </negative-combination>
+    <negative-combination>
+        <attr-value attribute="bank_name" value="not_emirates_nbd"/>
+    </negative-combination>
+    <negative-combination>
+        <attr-value attribute="bank_name" value="not_qnb"/>
+    </negative-combination>
+    <requirements-collection>
+        <requirement-node Ambiguity="" Complexity="Simple" DocumentName="" Keywords="" Ranking="2147483647" RequirementDescription="" RequirementId="Portugese_6" Restrictions=""/>
+    </requirements-collection>
+    <coverage-reqs-sets defaultCoverageRequirementsSet="jj">
+        <coverage-reqs-set description="" name="jj">
+            <coverage-req>
+                <attribute name="bank_name"/>
+                <coverage-goal coverage-goal-val="1"/>
+            </coverage-req>
+        </coverage-reqs-set>
+    </coverage-reqs-sets>
+    <neg-coverage-reqs-sets defaultCoverageRequirementsSet="SingleNegativeCoverageRequirementsSet" isAutoNegCoverageRequirements="true">
+        <coverage-reqs-set description="" name="SingleNegativeCoverageRequirementsSet">
+            <coverage-req>
+                <coverage-goal coverage-goal-val="1"/>
+                <negative-attribute-combination>
+                    <attribute name="bank_name"/>
+                </negative-attribute-combination>
+            </coverage-req>
+        </coverage-reqs-set>
+    </neg-coverage-reqs-sets>
+    <focus-ctd-decoration decorationName="DefaultTestCaseNameDecoration" decorationType="testCaseName" isActiveDecoration="false"/>
+    <focus-ctd-decoration decorationName="DefaultFreeStyleDecoration" decorationType="freeStyle" isActiveDecoration="true"/>
+    <focus-ctd-decoration decorationName="DefaultCucumberDecoration" decorationType="cucumberDecoration" isActiveDecoration="false"/>
+    <focus-ctd-decoration decorationName="DefaultStructuredDecoration" decorationType="structuredDecoration" isActiveDecoration="false"/>
+    <defaultParentDetails parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername=""/>
+    <deactivates/>
+    <attrs-to-delete/>
+    <pool_comments>
+        <pool_comment key="a1d6bafa-4ccd-4f4f-b343-91daba1b3a68" value="{&quot;name&quot;:&quot;bank_name&quot;,&quot;version&quot;:&quot;1&quot;}"/>
+    </pool_comments>
+    <db-dependencies/>
+    <focus-ctd-model-sync>
+        <focus-ctd-model-sync-mult/>
+        <focus-ctd-model-sync-na/>
+    </focus-ctd-model-sync>
+</focus-model>
