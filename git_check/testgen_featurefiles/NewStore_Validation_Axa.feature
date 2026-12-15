@@ -1,6 +1,6 @@
 @OMS @1.0 @OMS_OMS @New_Store_Validation
 Feature: New_Store_Validation
-@NewStore_BOPIS_SL_SQ_CC_FS @NewStore_Validation1
+@NewStore_BOPIS_SL_SQ_CC_FS @NewStore_Validation1 @NewStore_Validation_Axa1
 Scenario: S1_TC1_BOPIS_NewStore_goodpath_Single line Single quantity_Full Shipment_Loyal Customer Yes_BackRoom Pickup as Pick_All_Customer Pickup as Pick_All_Post appeasement Yes_Payment Credit Card
 Given I navigate to "(Order_Hub_URL)"
 #And Login to OMS
@@ -76,7 +76,7 @@ And I open new window with "(OIC_URL)"
 #And Verify CreditMemoEmail from OMS to HCL record in OIC Integrations
 #And Search for loyalty integration and verify single invoice number
 And I close browser
-@NewStore_BOPIS_SL_MQ_CC_PQS @NewStore_Validation2
+@NewStore_BOPIS_SL_MQ_CC_PQS @NewStore_Validation2 @NewStore_Validation_Axa2
 Scenario: S2_BOPIS_NewStore_SingleLineMultiQuantity_LoyalCustomer Yes_PartialQuantityShipment_BackRoomPickup  PartialQuantity _CustomerPickup  PartialQuantity_PostAppeasement Yes_Payment Credit Card
 Given I navigate to "(Order_Hub_URL)"
 #And Login to OMS
@@ -145,7 +145,7 @@ And I open new window with "(OIC_URL)"
 #And Verify CreditMemoEmail from OMS to HCL record in OIC Integrations
 #And Search for loyalty integration and verify single invoice number
 And I close browser
-@NewStore_BOPIS_ML_SQ_PP_BKP_RecordS_All @NewStore_Validation3
+@NewStore_BOPIS_ML_SQ_PP_BKP_RecordS_All @NewStore_Validation3 @NewStore_Validation_Axa3
 Scenario: S3_BOPIS_NewStore_MultilineSingleQuantity_LoyalCustomer Yes_BackRoomPickup RecordShortage All_Payment Paypal
 Given I navigate to "(Order_Hub_URL)"
 #And Login to OMS
@@ -185,7 +185,7 @@ And I open new window with "(OIC_URL)"
 #And Verify SalesOrderCancellation OMS RESA record in OIC Integrations
 #And Verify Order Cancel Emails from OMS to HCL record in OIC Integrations
 And I close browser
-@NewStore_BOPIS_ML_SQ_GC_CC_BKP_CallCenter_CancelAll @NewStore_Validation4
+@NewStore_BOPIS_ML_SQ_GC_CC_BKP_CallCenter_CancelAll @NewStore_Validation4 @NewStore_Validation_Axa4
 Scenario: S4_BOPIS_NewStore_SingleLineMultiQuantity_CallCenter Cancel_Payment GiftCard and CreditCard
 Given I navigate to "(Callcenter_URL)"
 #And Login to Call Center and Navigate to Home Page
@@ -245,7 +245,7 @@ And I open new window with "(OIC_URL)"
 #And Verify Order Cancel Emails from OMS to HCL record in OIC Integrations
 And I end conditional check
 And I close browser
-@NewStore_BOPIS_ML_SQ_GC_CC_BatchPKP_CP_RecordShortageAll @NewStore_Validation5
+@NewStore_BOPIS_ML_SQ_GC_CC_BatchPKP_CP_RecordShortageAll @NewStore_Validation5 @NewStore_Validation_Axa5
 Scenario: S5_BOPIS_Newstore_MultiLineSingleQuantity_BackRoomPickup PickInBatches_CustomerPickup RecordShort All_PostAppeasement No_LoyalCustomer Yes_Payment GiftCard and Paypal
 Given I navigate to "(Order_Hub_URL)"
 #And Login to OMS
@@ -285,7 +285,7 @@ And I open new window with "(OIC_URL)"
 #And Verify SalesOrderCancellation OMS RESA record in OIC Integrations
 #And Verify Order Cancel Emails from OMS to HCL record in OIC Integrations
 And I close browser
-@NewStore_VTS_ML_SQ_GC_GC_FS @NewStore_Validation6
+@NewStore_VTS_ML_SQ_GC_GC_FS @NewStore_Validation6 @NewStore_Validation_Axa6
 Scenario: S6_VTS__NewStore_MultiLineSingleQuantity_LoyalCustomer Yes_FullShipment_BackRoomPickup All_CustomerPickup All_PostAppeasement Yes_Payment GiftCard and GiftCard
 Given I navigate to "(Order_Hub_URL)"
 #And Login to OMS
@@ -386,7 +386,7 @@ And I open new window with "(OIC_URL)"
 #And Verify cancel refund email record in OIC Integrations
 #And Search for loyalty integration and verify single invoice number
 And I close browser
-@NewStore_VTS_SL_SQ_CC_CallCenter_CancelALL @NewStore_Validation7
+@NewStore_VTS_SL_SQ_CC_CallCenter_CancelALL @NewStore_Validation7 @NewStore_Validation_Axa7
 Scenario: S7_VTS_NewStore_SingleLineSingleQuantity_CallCenter Cancellation_Payment CreditCard
 Given I navigate to "(API_Tester_URL)"
 #And Generate Order Number for order creation
@@ -427,7 +427,7 @@ And I open new window with "(OIC_URL)"
 #And Verify Order Cancel Emails from OMS to HCL record in OIC Integrations
 And I end conditional check
 And I close browser
-@NewStore_VTS_SL_MQ_PP_Full_POCancel @NewStore_Validation8
+@NewStore_VTS_SL_MQ_PP_Full_POCancel @NewStore_Validation8 @NewStore_Validation_Axa8
 Scenario: S8_VTS__NewStore_SingleLineMultiQuantity_Full POCancellation_Payment Paypal
 Given I navigate to "(Order_Hub_URL)"
 #And Login to OMS
@@ -471,7 +471,7 @@ And I open new window with "(OIC_URL)"
 #And Verify Order Cancel Emails from OMS to HCL record in OIC Integrations
 #And Verify SalesOrderCancellation OMS RESA record in OIC Integrations
 And I close browser
-@NewStore_MIX_BOPIS_DC_CC @NewStore_Validation9
+@NewStore_MIX_BOPIS_DC_CC @NewStore_Validation9 @NewStore_Validation_Axa9
 Scenario: 9_NewStore_MixCart with BOPIS STHDC and paymenttype as CreditCard
 Given I navigate to "(Order_Hub_URL)"
 #And Login to OMS
@@ -519,7 +519,7 @@ And I switch to new window
 #And Execute the DB Query for YFS_EXPORT Table
 And "[DB_CAPTURE_ValidResponse201]" should be present
 And I close browser
-@NewStore_MIX_BOPIS_VTS_POW_PP @NewStore_Validation10
+@NewStore_MIX_BOPIS_VTS_POW_PP @NewStore_Validation10 @NewStore_Validation_Axa10
 Scenario: 12_MixCart with VTS Powership and paymenttype as Paypal
 Given I navigate to "(Order_Hub_URL)"
 #And Login to OMS
