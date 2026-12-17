@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE focus-model [
+]>
+<!--Model Created from Reqode--><focus-model auxDataFilesFolder="" classifyAttributesEnabled="false" frea_ai_smart_comment="" inputOutput="false" manual="true">
+    <model-identification modelTag="@DemoApp @1.2 @DemoApp_test @GenAI_generated">
+        <model-identification-field name="Application Name" partOfTag="true" value="DemoApp"/>
+        <model-identification-field name="Application code version #" partOfTag="true" value="1.2"/>
+        <model-identification-field name="Application Function" partOfTag="true" value="DemoApp_test"/>
+        <model-identification-field name="Updated Reason" partOfTag="false" value="New Model"/>
+        <model-identification-field name="Created By" partOfTag="false" value="rgtmp_durga_123"/>
+        <model-identification-field name="Created Date and Time" partOfTag="false" value="04 Sep 2026 06:38:50"/>
+        <model-identification-field name="Updated By" partOfTag="false" value="durga_123"/>
+        <model-identification-field name="Updated Date and Time" partOfTag="false" value="17 Dec 2026 07:28:48"/>
+        <model-identification-field name="Application Sub Function" partOfTag="true" value="GenAI_generated"/>
+        <model-identification-field name="Test Stage" partOfTag="false" value="wwew"/>
+        <model-identification-field name="Criticality" partOfTag="false" value=""/>
+        <model-identification-field name="Project" partOfTag="false" value=""/>
+        <model-identification-field name="Epic" partOfTag="false" value=""/>
+        <model-identification-field name="Feature" partOfTag="false" value=""/>
+        <model-identification-field name="User Story" partOfTag="false" value=""/>
+        <model-identification-field name="Git Comments" partOfTag="false" value="21321"/>
+        <model-identification-field name="Use attribute pool" partOfTag="false" value="true"/>
+    </model-identification>
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="authentication_method" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@DemoApp @1.2 @DemoApp_test @GenAI_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+        <value name="otp" neg-value="false" weight="1"/>
+        <value name="mfa" neg-value="false" weight="1"/>
+        <value name="invalid" neg-value="true" weight="1"/>
+        <value name="notapplicable" neg-value="false" weight="1"/>
+        <requirement ID="ZETA-264"/>
+    </attribute>
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="authentication_status" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@DemoApp @1.2 @DemoApp_test @GenAI_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+        <value name="success" neg-value="false" weight="1"/>
+        <value name="failure" neg-value="true" weight="1"/>
+        <requirement ID="ZETA-264"/>
+    </attribute>
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="authentication_version" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@DemoApp @1.2 @DemoApp_test @GenAI_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+        <value name="v1" neg-value="false" weight="1"/>
+        <value name="v2" neg-value="false" weight="1"/>
+        <requirement ID="ZETA-264"/>
+    </attribute>
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="tication_method" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@DemoApp @1.2 @DemoApp_test @GenAI_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+        <value name="invalid" neg-value="false" weight="1"/>
+        <requirement ID="ZETA-264"/>
+    </attribute>
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="tication_status" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@DemoApp @1.2 @DemoApp_test @GenAI_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+        <value name="failure" neg-value="false" weight="1"/>
+        <requirement ID="ZETA-264"/>
+    </attribute>
+    <negative-combination>
+        <attr-value attribute="authentication_status" value="failure"/>
+    </negative-combination>
+    <negative-combination>
+        <attr-value attribute="authentication_method" value="invalid"/>
+    </negative-combination>
+    <requirements-collection>
+        <requirement-node Ambiguity="" Complexity="Simple" DocumentName="" Keywords="" Ranking="2147483647" RequirementDescription="" RequirementId="ZETA-264" Restrictions=""/>
+    </requirements-collection>
+    <coverage-reqs-sets defaultCoverageRequirementsSet="default">
+        <coverage-reqs-set description="" name="default">
+            <coverage-req>
+                <attribute name="authentication_method"/>
+                <attribute name="authentication_status"/>
+                <attribute name="authentication_version"/>
+                <attribute name="tication_method"/>
+                <attribute name="tication_status"/>
+                <coverage-goal coverage-goal-val="1"/>
+            </coverage-req>
+        </coverage-reqs-set>
+    </coverage-reqs-sets>
+    <neg-coverage-reqs-sets defaultCoverageRequirementsSet="SingleNegativeCoverageRequirementsSet" isAutoNegCoverageRequirements="true">
+        <coverage-reqs-set description="" name="SingleNegativeCoverageRequirementsSet">
+            <coverage-req>
+                <coverage-goal coverage-goal-val="1"/>
+                <negative-attribute-combination>
+                    <attribute name="authentication_status"/>
+                </negative-attribute-combination>
+            </coverage-req>
+            <coverage-req>
+                <coverage-goal coverage-goal-val="1"/>
+                <negative-attribute-combination>
+                    <attribute name="authentication_method"/>
+                </negative-attribute-combination>
+            </coverage-req>
+        </coverage-reqs-set>
+    </neg-coverage-reqs-sets>
+    <focus-ctd-decoration decorationName="DefaultTestCaseNameDecoration" decorationType="testCaseName" isActiveDecoration="false"/>
+    <focus-ctd-decoration decorationName="DefaultFreeStyleDecoration" decorationType="freeStyle" isActiveDecoration="true"/>
+    <focus-ctd-decoration decorationName="DefaultCucumberDecoration" decorationType="cucumberDecoration" isActiveDecoration="false"/>
+    <focus-ctd-decoration decorationName="DefaultStructuredDecoration" decorationType="structuredDecoration" isActiveDecoration="false"/>
+    <defaultParentDetails parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername=""/>
+    <deactivates/>
+    <attrs-to-delete/>
+    <pool_comments>
+        <pool_comment key="7d7167bc-4ad8-40e9-8780-0471561d5f44" value="{&quot;name&quot;:&quot;tication_method&quot;,&quot;version&quot;:&quot;1&quot;}"/>
+        <pool_comment key="683f8914-94ba-4274-bc3f-9474540fd117" value="{&quot;name&quot;:&quot;authentication_version&quot;,&quot;version&quot;:&quot;1&quot;}"/>
+        <pool_comment key="a4de1b8a-0270-47bb-bdfb-17102daa67dd" value="{&quot;name&quot;:&quot;authentication_status&quot;,&quot;version&quot;:&quot;1&quot;}"/>
+        <pool_comment key="72ddec14-40c8-4c49-8757-d2d73defb80b" value="{&quot;name&quot;:&quot;tication_status&quot;,&quot;version&quot;:&quot;1&quot;}"/>
+        <pool_comment key="b037008b-82ad-4b3c-a8ed-ba7e9b1e2a3f" value="{&quot;name&quot;:&quot;authentication_method&quot;,&quot;version&quot;:&quot;1&quot;}"/>
+    </pool_comments>
+    <db-dependencies/>
+    <focus-ctd-model-sync>
+        <focus-ctd-model-sync-mult/>
+        <focus-ctd-model-sync-na/>
+    </focus-ctd-model-sync>
+</focus-model>
