@@ -1,0 +1,1106 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE focus-model [
+]>
+<!--Model Created from Reqode--><focus-model auxDataFilesFolder="" classifyAttributesEnabled="false" frea_ai_smart_comment="" inputOutput="false" manual="true">
+    <model-identification modelTag="@DemoApp @1.0 @DemoApp_test @GenAI_generated">
+        <model-identification-field name="Application Name" partOfTag="true" value="DemoApp"/>
+        <model-identification-field name="Application code version #" partOfTag="true" value="1.0"/>
+        <model-identification-field name="Application Function" partOfTag="true" value="DemoApp_test"/>
+        <model-identification-field name="Updated Reason" partOfTag="false" value="New Model"/>
+        <model-identification-field name="Created By" partOfTag="false" value="rgtmp_harshini.grandhe"/>
+        <model-identification-field name="Created Date and Time" partOfTag="false" value="08 May 2026 04:37:51"/>
+        <model-identification-field name="Updated By" partOfTag="false" value="durga_123"/>
+        <model-identification-field name="Updated Date and Time" partOfTag="false" value="17 Dec 2026 11:37:56"/>
+        <model-identification-field name="Application Sub Function" partOfTag="true" value="GenAI_generated"/>
+        <model-identification-field name="Test Stage" partOfTag="false" value=""/>
+        <model-identification-field name="Criticality" partOfTag="false" value=""/>
+        <model-identification-field name="Project" partOfTag="false" value=""/>
+        <model-identification-field name="Epic" partOfTag="false" value=""/>
+        <model-identification-field name="Feature" partOfTag="false" value=""/>
+        <model-identification-field name="User Story" partOfTag="false" value=""/>
+        <model-identification-field name="Git Comments" partOfTag="false" value=""/>
+        <model-identification-field name="Use attribute pool" partOfTag="false" value="true"/>
+    </model-identification>
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="userid" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@DemoApp @1.0 @DemoApp_test @GenAI_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+        <value name="valid" neg-value="false" weight="1"/>
+        <value name="invalid" neg-value="true" weight="1"/>
+    </attribute>
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="useridtype" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@DemoApp @1.0 @DemoApp_test @GenAI_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+        <value name="valid" neg-value="false" weight="1"/>
+        <value name="invalid" neg-value="true" weight="1"/>
+    </attribute>
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="secret" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@DemoApp @1.0 @DemoApp_test @GenAI_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+        <value name="valid" neg-value="false" weight="1"/>
+        <value name="invalid" neg-value="true" weight="1"/>
+    </attribute>
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="trcid" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@DemoApp @1.0 @DemoApp_test @GenAI_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+        <value name="valid" neg-value="false" weight="1"/>
+        <value name="invalid" neg-value="true" weight="1"/>
+    </attribute>
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="version" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@DemoApp @1.0 @DemoApp_test @GenAI_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+        <value name="valid" neg-value="false" weight="1"/>
+        <value name="invalid" neg-value="true" weight="1"/>
+    </attribute>
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="body_payeedtl_regid" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@DemoApp @1.0 @DemoApp_test @GenAI_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+        <value name="valid" neg-value="false" weight="1"/>
+        <value name="invalid" neg-value="true" weight="1"/>
+    </attribute>
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="body_payeedtl_acctid" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@DemoApp @1.0 @DemoApp_test @GenAI_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+        <value name="valid" neg-value="false" weight="1"/>
+        <value name="invalid" neg-value="true" weight="1"/>
+    </attribute>
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="body_payeedtl_consumercd" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@DemoApp @1.0 @DemoApp_test @GenAI_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+        <value name="valid" neg-value="false" weight="1"/>
+        <value name="invalid" neg-value="true" weight="1"/>
+    </attribute>
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="body_payeedtl_banktype" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@DemoApp @1.0 @DemoApp_test @GenAI_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+        <value name="h" neg-value="false" weight="1"/>
+        <value name="o" neg-value="false" weight="1"/>
+        <value name="invalid" neg-value="true" weight="1"/>
+    </attribute>
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="body_payeedtl_fullnm" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@DemoApp @1.0 @DemoApp_test @GenAI_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+        <value name="valid" neg-value="false" weight="1"/>
+        <value name="invalid" neg-value="true" weight="1"/>
+    </attribute>
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="body_payeedtl_ifsccd" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@DemoApp @1.0 @DemoApp_test @GenAI_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+        <value name="valid" neg-value="false" weight="1"/>
+        <value name="invalid" neg-value="true" weight="1"/>
+        <value name="empty" neg-value="true" weight="1"/>
+    </attribute>
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="body_firstauthmode" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@DemoApp @1.0 @DemoApp_test @GenAI_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+        <value name="valid" neg-value="false" weight="1"/>
+        <value name="invalid" neg-value="true" weight="1"/>
+        <value name="empty" neg-value="true" weight="1"/>
+        <value name="notapplicable" neg-value="false" weight="1"/>
+    </attribute>
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="body_secondauthmode" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@DemoApp @1.0 @DemoApp_test @GenAI_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+        <value name="valid" neg-value="false" weight="1"/>
+        <value name="invalid" neg-value="true" weight="1"/>
+        <value name="empty" neg-value="true" weight="1"/>
+        <value name="notapplicable" neg-value="false" weight="1"/>
+    </attribute>
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="body_otpmedium" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@DemoApp @1.0 @DemoApp_test @GenAI_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+        <value name="call" neg-value="false" weight="1"/>
+        <value name="email" neg-value="false" weight="1"/>
+        <value name="sms" neg-value="false" weight="1"/>
+        <value name="invalid" neg-value="true" weight="1"/>
+        <value name="empty" neg-value="true" weight="1"/>
+    </attribute>
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="body_useracctid" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@DemoApp @1.0 @DemoApp_test @GenAI_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+        <value name="valid" neg-value="false" weight="1"/>
+        <value name="invalid" neg-value="true" weight="1"/>
+    </attribute>
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="body_txnamt" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@DemoApp @1.0 @DemoApp_test @GenAI_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+        <value name="valid" neg-value="false" weight="1"/>
+        <value name="invalid" neg-value="true" weight="1"/>
+    </attribute>
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="body_pymtmode" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@DemoApp @1.0 @DemoApp_test @GenAI_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+        <value name="neft" neg-value="false" weight="1"/>
+        <value name="rtgs" neg-value="false" weight="1"/>
+        <value name="imps" neg-value="false" weight="1"/>
+        <value name="withinicici" neg-value="false" weight="1"/>
+        <value name="invalid" neg-value="true" weight="1"/>
+    </attribute>
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="body_freqtype" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@DemoApp @1.0 @DemoApp_test @GenAI_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+        <value name="o" neg-value="false" weight="1"/>
+        <value name="r" neg-value="false" weight="1"/>
+        <value name="invalid" neg-value="true" weight="1"/>
+    </attribute>
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="body_pymtdt" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@DemoApp @1.0 @DemoApp_test @GenAI_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+        <value name="valid" neg-value="false" weight="1"/>
+        <value name="invalid" neg-value="true" weight="1"/>
+    </attribute>
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="body_recurfreq" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@DemoApp @1.0 @DemoApp_test @GenAI_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+        <value name="monthly" neg-value="false" weight="1"/>
+        <value name="bimonthly" neg-value="false" weight="1"/>
+        <value name="weekly" neg-value="false" weight="1"/>
+        <value name="biweekly" neg-value="false" weight="1"/>
+        <value name="quarterly" neg-value="false" weight="1"/>
+        <value name="annual" neg-value="false" weight="1"/>
+        <value name="4weekly" neg-value="false" weight="1"/>
+        <value name="single_request" neg-value="false" weight="1"/>
+        <value name="semi_annual" neg-value="false" weight="1"/>
+        <value name="not_applicable" neg-value="false" weight="1"/>
+        <value name="multiple_request" neg-value="false" weight="1"/>
+        <value name="invalid" neg-value="true" weight="1"/>
+        <value name="empty" neg-value="true" weight="1"/>
+        <value name="not" neg-value="false" weight="1"/>
+        <value name="valid" neg-value="false" weight="1"/>
+        <value name="single" neg-value="false" weight="1"/>
+    </attribute>
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="body_noofpymt" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@DemoApp @1.0 @DemoApp_test @GenAI_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+        <value name="valid" neg-value="false" weight="1"/>
+        <value name="invalid" neg-value="true" weight="1"/>
+        <value name="empty" neg-value="true" weight="1"/>
+    </attribute>
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="body_mpin" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@DemoApp @1.0 @DemoApp_test @GenAI_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+        <value name="valid" neg-value="false" weight="1"/>
+        <value name="invalid" neg-value="true" weight="1"/>
+        <value name="empty" neg-value="true" weight="1"/>
+    </attribute>
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="body_griddtl_authchar1" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@DemoApp @1.0 @DemoApp_test @GenAI_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+        <value name="valid" neg-value="false" weight="1"/>
+        <value name="invalid" neg-value="true" weight="1"/>
+    </attribute>
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="body_griddtl_authchar2" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@DemoApp @1.0 @DemoApp_test @GenAI_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+        <value name="valid" neg-value="false" weight="1"/>
+        <value name="invalid" neg-value="true" weight="1"/>
+        <value name="notapplicable" neg-value="false" weight="1"/>
+    </attribute>
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="body_griddtl_authchar3" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@DemoApp @1.0 @DemoApp_test @GenAI_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+        <value name="valid" neg-value="false" weight="1"/>
+        <value name="invalid" neg-value="true" weight="1"/>
+        <value name="notapplicable" neg-value="false" weight="1"/>
+    </attribute>
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="body_griddtl_authcdchar1" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@DemoApp @1.0 @DemoApp_test @GenAI_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+        <value name="valid" neg-value="false" weight="1"/>
+        <value name="invalid" neg-value="true" weight="1"/>
+    </attribute>
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="body_griddtl_authcdchar2" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@DemoApp @1.0 @DemoApp_test @GenAI_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+        <value name="valid" neg-value="false" weight="1"/>
+        <value name="invalid" neg-value="true" weight="1"/>
+        <value name="notapplicable" neg-value="false" weight="1"/>
+    </attribute>
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="body_griddtl_authcdchar3" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@DemoApp @1.0 @DemoApp_test @GenAI_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+        <value name="valid" neg-value="false" weight="1"/>
+        <value name="invalid" neg-value="true" weight="1"/>
+        <value name="notapplicable" neg-value="false" weight="1"/>
+    </attribute>
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="body_otpdtl_otp" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@DemoApp @1.0 @DemoApp_test @GenAI_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+        <value name="valid" neg-value="false" weight="1"/>
+        <value name="invalid" neg-value="true" weight="1"/>
+        <value name="empty" neg-value="true" weight="1"/>
+    </attribute>
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="head_requestdttm" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@DemoApp @1.0 @DemoApp_test @GenAI_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+        <value name="valid" neg-value="false" weight="1"/>
+        <value name="invalid" neg-value="true" weight="1"/>
+    </attribute>
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="response_statuscd" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@DemoApp @1.0 @DemoApp_test @GenAI_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+        <value name="success" neg-value="false" weight="1"/>
+        <value name="error" neg-value="true" weight="1"/>
+        <value name="invalid" neg-value="true" weight="1"/>
+    </attribute>
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="response_txnstatus" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@DemoApp @1.0 @DemoApp_test @GenAI_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+        <value name="success" neg-value="false" weight="1"/>
+        <value name="failed" neg-value="true" weight="1"/>
+        <value name="invalid" neg-value="true" weight="1"/>
+    </attribute>
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="body_ochsign" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@DemoApp @1.0 @DemoApp_test @GenAI_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+        <value name="invalid" neg-value="false" weight="1"/>
+        <value name="others" neg-value="false" weight="1"/>
+    </attribute>
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="body_remarks" parentDetailsApplicationName="DemoApp" parentDetailsFunctionality="test" parentDetailsModel="2105yaml1.model" parentDetailsModelTag="@DemoApp @1.0 @DemoApp_test @GenAI_generated" parentDetailsPortfolio="SanityPortfolio" parentDetailsTenantId="NG_Regression_Testing" parentDetailsUsername="durga_123" poolId="22" revision="" type="STRING">
+        <value name="invalid" neg-value="false" weight="2"/>
+        <value name="others" neg-value="false" weight="1"/>
+    </attribute>
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="body_parentaccttype" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@DemoApp @1.0 @DemoApp_test @GenAI_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+        <value name="invalid" neg-value="false" weight="1"/>
+        <value name="others" neg-value="false" weight="1"/>
+    </attribute>
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="body_adaptiveauthstatus" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@DemoApp @1.0 @DemoApp_test @GenAI_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+        <value name="invalid" neg-value="false" weight="1"/>
+        <value name="others" neg-value="false" weight="1"/>
+    </attribute>
+    <restriction expression="!(body_payeedtl_banktype.equals(&quot;h&quot;)) || body_payeedtl_ifsccd.equals(&quot;valid&quot;)" group="" groupedExpression="!(body_payeedtl_banktype.equals(&quot;h&quot;)) || body_payeedtl_ifsccd.equals(&quot;valid&quot;)" iff="false" isActive="true" isAutoGenerated="false" name="" type="If-Then">
+        <if-expr is_or="true">
+            <focus-ctd-cond attribute="body_payeedtl_banktype" operation="Equals">
+                <focus-ctd-cond-val value="h"/>
+            </focus-ctd-cond>
+        </if-expr>
+        <then-expr is_or="true">
+            <focus-ctd-cond attribute="body_payeedtl_ifsccd" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+        </then-expr>
+    </restriction>
+    <restriction expression="!(body_payeedtl_banktype.equals(&quot;o&quot;)) || body_payeedtl_ifsccd.equals(&quot;valid&quot;)" group="" groupedExpression="!(body_payeedtl_banktype.equals(&quot;o&quot;)) || body_payeedtl_ifsccd.equals(&quot;valid&quot;)" iff="false" isActive="true" isAutoGenerated="false" name="" type="If-Then">
+        <if-expr is_or="true">
+            <focus-ctd-cond attribute="body_payeedtl_banktype" operation="Equals">
+                <focus-ctd-cond-val value="o"/>
+            </focus-ctd-cond>
+        </if-expr>
+        <then-expr is_or="true">
+            <focus-ctd-cond attribute="body_payeedtl_ifsccd" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+        </then-expr>
+    </restriction>
+    <restriction expression="!(body_firstauthmode.equals(&quot;empty&quot;)) || body_secondauthmode.equals(&quot;notapplicable&quot;)" group="" groupedExpression="!(body_firstauthmode.equals(&quot;empty&quot;)) || body_secondauthmode.equals(&quot;notapplicable&quot;)" iff="false" isActive="false" isAutoGenerated="false" name="" type="If-Then">
+        <if-expr is_or="true">
+            <focus-ctd-cond attribute="body_firstauthmode" operation="Equals">
+                <focus-ctd-cond-val value="empty"/>
+            </focus-ctd-cond>
+        </if-expr>
+        <then-expr is_or="true">
+            <focus-ctd-cond attribute="body_secondauthmode" operation="Equals">
+                <focus-ctd-cond-val value="notapplicable"/>
+            </focus-ctd-cond>
+        </then-expr>
+    </restriction>
+    <restriction expression="!(body_secondauthmode.equals(&quot;empty&quot;)) || body_firstauthmode.equals(&quot;notapplicable&quot;)" group="" groupedExpression="!(body_secondauthmode.equals(&quot;empty&quot;)) || body_firstauthmode.equals(&quot;notapplicable&quot;)" iff="false" isActive="false" isAutoGenerated="false" name="" type="If-Then">
+        <if-expr is_or="true">
+            <focus-ctd-cond attribute="body_secondauthmode" operation="Equals">
+                <focus-ctd-cond-val value="empty"/>
+            </focus-ctd-cond>
+        </if-expr>
+        <then-expr is_or="true">
+            <focus-ctd-cond attribute="body_firstauthmode" operation="Equals">
+                <focus-ctd-cond-val value="notapplicable"/>
+            </focus-ctd-cond>
+        </then-expr>
+    </restriction>
+    <restriction expression="!(body_otpmedium.equals(&quot;empty&quot;)) || body_otpdtl_otp.equals(&quot;empty&quot;)" group="" groupedExpression="!(body_otpmedium.equals(&quot;empty&quot;)) || body_otpdtl_otp.equals(&quot;empty&quot;)" iff="false" isActive="false" isAutoGenerated="false" name="" type="If-Then">
+        <if-expr is_or="true">
+            <focus-ctd-cond attribute="body_otpmedium" operation="Equals">
+                <focus-ctd-cond-val value="empty"/>
+            </focus-ctd-cond>
+        </if-expr>
+        <then-expr is_or="true">
+            <focus-ctd-cond attribute="body_otpdtl_otp" operation="Equals">
+                <focus-ctd-cond-val value="empty"/>
+            </focus-ctd-cond>
+        </then-expr>
+    </restriction>
+    <restriction expression="!(body_pymtmode.equals(&quot;withinicici&quot;)) || body_payeedtl_banktype.equals(&quot;o&quot;)" group="" groupedExpression="!(body_pymtmode.equals(&quot;withinicici&quot;)) || body_payeedtl_banktype.equals(&quot;o&quot;)" iff="false" isActive="false" isAutoGenerated="false" name="" type="If-Then">
+        <if-expr is_or="true">
+            <focus-ctd-cond attribute="body_pymtmode" operation="Equals">
+                <focus-ctd-cond-val value="withinicici"/>
+            </focus-ctd-cond>
+        </if-expr>
+        <then-expr is_or="true">
+            <focus-ctd-cond attribute="body_payeedtl_banktype" operation="Equals">
+                <focus-ctd-cond-val value="o"/>
+            </focus-ctd-cond>
+        </then-expr>
+    </restriction>
+    <restriction expression="!(body_freqtype.equals(&quot;o&quot;)) || body_recurfreq.equals(&quot;not&quot;)" group="" groupedExpression="!(body_freqtype.equals(&quot;o&quot;)) || body_recurfreq.equals(&quot;not&quot;)" iff="false" isActive="false" isAutoGenerated="false" name="" type="If-Then">
+        <if-expr is_or="true">
+            <focus-ctd-cond attribute="body_freqtype" operation="Equals">
+                <focus-ctd-cond-val value="o"/>
+            </focus-ctd-cond>
+        </if-expr>
+        <then-expr is_or="true">
+            <focus-ctd-cond attribute="body_recurfreq" operation="Equals">
+                <focus-ctd-cond-val value="not"/>
+            </focus-ctd-cond>
+        </then-expr>
+    </restriction>
+    <restriction expression="!(body_freqtype.equals(&quot;r&quot;)) || body_recurfreq.equals(&quot;valid&quot;)" group="" groupedExpression="!(body_freqtype.equals(&quot;r&quot;)) || body_recurfreq.equals(&quot;valid&quot;)" iff="false" isActive="false" isAutoGenerated="false" name="" type="If-Then">
+        <if-expr is_or="true">
+            <focus-ctd-cond attribute="body_freqtype" operation="Equals">
+                <focus-ctd-cond-val value="r"/>
+            </focus-ctd-cond>
+        </if-expr>
+        <then-expr is_or="true">
+            <focus-ctd-cond attribute="body_recurfreq" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+        </then-expr>
+    </restriction>
+    <restriction expression="!(body_recurfreq.equals(&quot;empty&quot;)) || body_noofpymt.equals(&quot;empty&quot;)" group="" groupedExpression="!(body_recurfreq.equals(&quot;empty&quot;)) || body_noofpymt.equals(&quot;empty&quot;)" iff="false" isActive="false" isAutoGenerated="false" name="" type="If-Then">
+        <if-expr is_or="true">
+            <focus-ctd-cond attribute="body_recurfreq" operation="Equals">
+                <focus-ctd-cond-val value="empty"/>
+            </focus-ctd-cond>
+        </if-expr>
+        <then-expr is_or="true">
+            <focus-ctd-cond attribute="body_noofpymt" operation="Equals">
+                <focus-ctd-cond-val value="empty"/>
+            </focus-ctd-cond>
+        </then-expr>
+    </restriction>
+    <restriction expression="!(body_recurfreq.equals(&quot;not&quot;)) || body_noofpymt.equals(&quot;empty&quot;)" group="" groupedExpression="!(body_recurfreq.equals(&quot;not&quot;)) || body_noofpymt.equals(&quot;empty&quot;)" iff="false" isActive="false" isAutoGenerated="false" name="" type="If-Then">
+        <if-expr is_or="true">
+            <focus-ctd-cond attribute="body_recurfreq" operation="Equals">
+                <focus-ctd-cond-val value="not"/>
+            </focus-ctd-cond>
+        </if-expr>
+        <then-expr is_or="true">
+            <focus-ctd-cond attribute="body_noofpymt" operation="Equals">
+                <focus-ctd-cond-val value="empty"/>
+            </focus-ctd-cond>
+        </then-expr>
+    </restriction>
+    <restriction expression="!(body_recurfreq.equals(&quot;single&quot;)) || body_noofpymt.equals(&quot;empty&quot;)" group="" groupedExpression="!(body_recurfreq.equals(&quot;single&quot;)) || body_noofpymt.equals(&quot;empty&quot;)" iff="false" isActive="false" isAutoGenerated="false" name="" type="If-Then">
+        <if-expr is_or="true">
+            <focus-ctd-cond attribute="body_recurfreq" operation="Equals">
+                <focus-ctd-cond-val value="single"/>
+            </focus-ctd-cond>
+        </if-expr>
+        <then-expr is_or="true">
+            <focus-ctd-cond attribute="body_noofpymt" operation="Equals">
+                <focus-ctd-cond-val value="empty"/>
+            </focus-ctd-cond>
+        </then-expr>
+    </restriction>
+    <restriction expression="!(body_griddtl_authchar1.equals(&quot;invalid&quot;)) || body_griddtl_authchar2.equals(&quot;notapplicable&quot;)" group="" groupedExpression="!(body_griddtl_authchar1.equals(&quot;invalid&quot;)) || body_griddtl_authchar2.equals(&quot;notapplicable&quot;)" iff="false" isActive="false" isAutoGenerated="false" name="" type="If-Then">
+        <if-expr is_or="true">
+            <focus-ctd-cond attribute="body_griddtl_authchar1" operation="Equals">
+                <focus-ctd-cond-val value="invalid"/>
+            </focus-ctd-cond>
+        </if-expr>
+        <then-expr is_or="true">
+            <focus-ctd-cond attribute="body_griddtl_authchar2" operation="Equals">
+                <focus-ctd-cond-val value="notapplicable"/>
+            </focus-ctd-cond>
+        </then-expr>
+    </restriction>
+    <restriction expression="!(body_griddtl_authchar2.equals(&quot;invalid&quot;)) || body_griddtl_authchar3.equals(&quot;notapplicable&quot;)" group="" groupedExpression="!(body_griddtl_authchar2.equals(&quot;invalid&quot;)) || body_griddtl_authchar3.equals(&quot;notapplicable&quot;)" iff="false" isActive="false" isAutoGenerated="false" name="" type="If-Then">
+        <if-expr is_or="true">
+            <focus-ctd-cond attribute="body_griddtl_authchar2" operation="Equals">
+                <focus-ctd-cond-val value="invalid"/>
+            </focus-ctd-cond>
+        </if-expr>
+        <then-expr is_or="true">
+            <focus-ctd-cond attribute="body_griddtl_authchar3" operation="Equals">
+                <focus-ctd-cond-val value="notapplicable"/>
+            </focus-ctd-cond>
+        </then-expr>
+    </restriction>
+    <restriction expression="!(body_griddtl_authcdchar1.equals(&quot;invalid&quot;)) || body_griddtl_authcdchar2.equals(&quot;notapplicable&quot;)" group="" groupedExpression="!(body_griddtl_authcdchar1.equals(&quot;invalid&quot;)) || body_griddtl_authcdchar2.equals(&quot;notapplicable&quot;)" iff="false" isActive="false" isAutoGenerated="false" name="" type="If-Then">
+        <if-expr is_or="true">
+            <focus-ctd-cond attribute="body_griddtl_authcdchar1" operation="Equals">
+                <focus-ctd-cond-val value="invalid"/>
+            </focus-ctd-cond>
+        </if-expr>
+        <then-expr is_or="true">
+            <focus-ctd-cond attribute="body_griddtl_authcdchar2" operation="Equals">
+                <focus-ctd-cond-val value="notapplicable"/>
+            </focus-ctd-cond>
+        </then-expr>
+    </restriction>
+    <restriction expression="!(body_griddtl_authcdchar2.equals(&quot;invalid&quot;)) || body_griddtl_authcdchar3.equals(&quot;notapplicable&quot;)" group="" groupedExpression="!(body_griddtl_authcdchar2.equals(&quot;invalid&quot;)) || body_griddtl_authcdchar3.equals(&quot;notapplicable&quot;)" iff="false" isActive="false" isAutoGenerated="false" name="" type="If-Then">
+        <if-expr is_or="true">
+            <focus-ctd-cond attribute="body_griddtl_authcdchar2" operation="Equals">
+                <focus-ctd-cond-val value="invalid"/>
+            </focus-ctd-cond>
+        </if-expr>
+        <then-expr is_or="true">
+            <focus-ctd-cond attribute="body_griddtl_authcdchar3" operation="Equals">
+                <focus-ctd-cond-val value="notapplicable"/>
+            </focus-ctd-cond>
+        </then-expr>
+    </restriction>
+    <restriction expression="!(response_statuscd.equals(&quot;error&quot;)) || response_txnstatus.equals(&quot;failed&quot;)" group="" groupedExpression="!(response_statuscd.equals(&quot;error&quot;)) || response_txnstatus.equals(&quot;failed&quot;)" iff="false" isActive="false" isAutoGenerated="false" name="" type="If-Then">
+        <if-expr is_or="true">
+            <focus-ctd-cond attribute="response_statuscd" operation="Equals">
+                <focus-ctd-cond-val value="error"/>
+            </focus-ctd-cond>
+        </if-expr>
+        <then-expr is_or="true">
+            <focus-ctd-cond attribute="response_txnstatus" operation="Equals">
+                <focus-ctd-cond-val value="failed"/>
+            </focus-ctd-cond>
+        </then-expr>
+    </restriction>
+    <restriction expression="!(response_statuscd.equals(&quot;success&quot;)) || response_txnstatus.equals(&quot;success&quot;)" group="" groupedExpression="!(response_statuscd.equals(&quot;success&quot;)) || response_txnstatus.equals(&quot;success&quot;)" iff="false" isActive="false" isAutoGenerated="false" name="" type="If-Then">
+        <if-expr is_or="true">
+            <focus-ctd-cond attribute="response_statuscd" operation="Equals">
+                <focus-ctd-cond-val value="success"/>
+            </focus-ctd-cond>
+        </if-expr>
+        <then-expr is_or="true">
+            <focus-ctd-cond attribute="response_txnstatus" operation="Equals">
+                <focus-ctd-cond-val value="success"/>
+            </focus-ctd-cond>
+        </then-expr>
+    </restriction>
+    <restriction expression="!(body_mpin.equals(&quot;invalid&quot;)) || response_statuscd.equals(&quot;error&quot;)" group="" groupedExpression="!(body_mpin.equals(&quot;invalid&quot;)) || response_statuscd.equals(&quot;error&quot;)" iff="false" isActive="false" isAutoGenerated="false" name="" type="If-Then">
+        <if-expr is_or="true">
+            <focus-ctd-cond attribute="body_mpin" operation="Equals">
+                <focus-ctd-cond-val value="invalid"/>
+            </focus-ctd-cond>
+        </if-expr>
+        <then-expr is_or="true">
+            <focus-ctd-cond attribute="response_statuscd" operation="Equals">
+                <focus-ctd-cond-val value="error"/>
+            </focus-ctd-cond>
+        </then-expr>
+    </restriction>
+    <restriction expression="!(body_useracctid.equals(&quot;invalid&quot;)) || response_statuscd.equals(&quot;error&quot;)" group="" groupedExpression="!(body_useracctid.equals(&quot;invalid&quot;)) || response_statuscd.equals(&quot;error&quot;)" iff="false" isActive="false" isAutoGenerated="false" name="" type="If-Then">
+        <if-expr is_or="true">
+            <focus-ctd-cond attribute="body_useracctid" operation="Equals">
+                <focus-ctd-cond-val value="invalid"/>
+            </focus-ctd-cond>
+        </if-expr>
+        <then-expr is_or="true">
+            <focus-ctd-cond attribute="response_statuscd" operation="Equals">
+                <focus-ctd-cond-val value="error"/>
+            </focus-ctd-cond>
+        </then-expr>
+    </restriction>
+    <restriction expression="!(body_txnamt.equals(&quot;invalid&quot;)) || response_statuscd.equals(&quot;error&quot;)" group="" groupedExpression="!(body_txnamt.equals(&quot;invalid&quot;)) || response_statuscd.equals(&quot;error&quot;)" iff="false" isActive="false" isAutoGenerated="false" name="" type="If-Then">
+        <if-expr is_or="true">
+            <focus-ctd-cond attribute="body_txnamt" operation="Equals">
+                <focus-ctd-cond-val value="invalid"/>
+            </focus-ctd-cond>
+        </if-expr>
+        <then-expr is_or="true">
+            <focus-ctd-cond attribute="response_statuscd" operation="Equals">
+                <focus-ctd-cond-val value="error"/>
+            </focus-ctd-cond>
+        </then-expr>
+    </restriction>
+    <restriction expression="!(body_pymtdt.equals(&quot;invalid&quot;)) || response_statuscd.equals(&quot;error&quot;)" group="" groupedExpression="!(body_pymtdt.equals(&quot;invalid&quot;)) || response_statuscd.equals(&quot;error&quot;)" iff="false" isActive="false" isAutoGenerated="false" name="" type="If-Then">
+        <if-expr is_or="true">
+            <focus-ctd-cond attribute="body_pymtdt" operation="Equals">
+                <focus-ctd-cond-val value="invalid"/>
+            </focus-ctd-cond>
+        </if-expr>
+        <then-expr is_or="true">
+            <focus-ctd-cond attribute="response_statuscd" operation="Equals">
+                <focus-ctd-cond-val value="error"/>
+            </focus-ctd-cond>
+        </then-expr>
+    </restriction>
+    <restriction expression="!(head_requestdttm.equals(&quot;invalid&quot;)) || response_statuscd.equals(&quot;error&quot;)" group="" groupedExpression="!(head_requestdttm.equals(&quot;invalid&quot;)) || response_statuscd.equals(&quot;error&quot;)" iff="false" isActive="false" isAutoGenerated="false" name="" type="If-Then">
+        <if-expr is_or="true">
+            <focus-ctd-cond attribute="head_requestdttm" operation="Equals">
+                <focus-ctd-cond-val value="invalid"/>
+            </focus-ctd-cond>
+        </if-expr>
+        <then-expr is_or="true">
+            <focus-ctd-cond attribute="response_statuscd" operation="Equals">
+                <focus-ctd-cond-val value="error"/>
+            </focus-ctd-cond>
+        </then-expr>
+    </restriction>
+    <restriction expression="!(body_payeedtl_regid.equals(&quot;invalid&quot;)) || response_statuscd.equals(&quot;error&quot;)" group="" groupedExpression="!(body_payeedtl_regid.equals(&quot;invalid&quot;)) || response_statuscd.equals(&quot;error&quot;)" iff="false" isActive="false" isAutoGenerated="false" name="" type="If-Then">
+        <if-expr is_or="true">
+            <focus-ctd-cond attribute="body_payeedtl_regid" operation="Equals">
+                <focus-ctd-cond-val value="invalid"/>
+            </focus-ctd-cond>
+        </if-expr>
+        <then-expr is_or="true">
+            <focus-ctd-cond attribute="response_statuscd" operation="Equals">
+                <focus-ctd-cond-val value="error"/>
+            </focus-ctd-cond>
+        </then-expr>
+    </restriction>
+    <restriction expression="!(body_payeedtl_acctid.equals(&quot;invalid&quot;)) || response_statuscd.equals(&quot;error&quot;)" group="" groupedExpression="!(body_payeedtl_acctid.equals(&quot;invalid&quot;)) || response_statuscd.equals(&quot;error&quot;)" iff="false" isActive="false" isAutoGenerated="false" name="" type="If-Then">
+        <if-expr is_or="true">
+            <focus-ctd-cond attribute="body_payeedtl_acctid" operation="Equals">
+                <focus-ctd-cond-val value="invalid"/>
+            </focus-ctd-cond>
+        </if-expr>
+        <then-expr is_or="true">
+            <focus-ctd-cond attribute="response_statuscd" operation="Equals">
+                <focus-ctd-cond-val value="error"/>
+            </focus-ctd-cond>
+        </then-expr>
+    </restriction>
+    <restriction expression="!(body_payeedtl_consumercd.equals(&quot;invalid&quot;)) || response_statuscd.equals(&quot;error&quot;)" group="" groupedExpression="!(body_payeedtl_consumercd.equals(&quot;invalid&quot;)) || response_statuscd.equals(&quot;error&quot;)" iff="false" isActive="false" isAutoGenerated="false" name="" type="If-Then">
+        <if-expr is_or="true">
+            <focus-ctd-cond attribute="body_payeedtl_consumercd" operation="Equals">
+                <focus-ctd-cond-val value="invalid"/>
+            </focus-ctd-cond>
+        </if-expr>
+        <then-expr is_or="true">
+            <focus-ctd-cond attribute="response_statuscd" operation="Equals">
+                <focus-ctd-cond-val value="error"/>
+            </focus-ctd-cond>
+        </then-expr>
+    </restriction>
+    <restriction expression="!(body_payeedtl_fullnm.equals(&quot;invalid&quot;)) || response_statuscd.equals(&quot;error&quot;)" group="" groupedExpression="!(body_payeedtl_fullnm.equals(&quot;invalid&quot;)) || response_statuscd.equals(&quot;error&quot;)" iff="false" isActive="false" isAutoGenerated="false" name="" type="If-Then">
+        <if-expr is_or="true">
+            <focus-ctd-cond attribute="body_payeedtl_fullnm" operation="Equals">
+                <focus-ctd-cond-val value="invalid"/>
+            </focus-ctd-cond>
+        </if-expr>
+        <then-expr is_or="true">
+            <focus-ctd-cond attribute="response_statuscd" operation="Equals">
+                <focus-ctd-cond-val value="error"/>
+            </focus-ctd-cond>
+        </then-expr>
+    </restriction>
+    <restriction expression="!(body_ochsign.equals(&quot;invalid&quot;)) || response_statuscd.equals(&quot;error&quot;)" group="" groupedExpression="!(body_ochsign.equals(&quot;invalid&quot;)) || response_statuscd.equals(&quot;error&quot;)" iff="false" isActive="false" isAutoGenerated="false" name="" type="If-Then">
+        <if-expr is_or="true">
+            <focus-ctd-cond attribute="body_ochsign" operation="Equals">
+                <focus-ctd-cond-val value="invalid"/>
+            </focus-ctd-cond>
+        </if-expr>
+        <then-expr is_or="true">
+            <focus-ctd-cond attribute="response_statuscd" operation="Equals">
+                <focus-ctd-cond-val value="error"/>
+            </focus-ctd-cond>
+        </then-expr>
+    </restriction>
+    <restriction expression="!(body_otpdtl_otp.equals(&quot;invalid&quot;)) || response_statuscd.equals(&quot;error&quot;)" group="" groupedExpression="!(body_otpdtl_otp.equals(&quot;invalid&quot;)) || response_statuscd.equals(&quot;error&quot;)" iff="false" isActive="false" isAutoGenerated="false" name="" type="If-Then">
+        <if-expr is_or="true">
+            <focus-ctd-cond attribute="body_otpdtl_otp" operation="Equals">
+                <focus-ctd-cond-val value="invalid"/>
+            </focus-ctd-cond>
+        </if-expr>
+        <then-expr is_or="true">
+            <focus-ctd-cond attribute="response_statuscd" operation="Equals">
+                <focus-ctd-cond-val value="error"/>
+            </focus-ctd-cond>
+        </then-expr>
+    </restriction>
+    <restriction expression="!(trcid.equals(&quot;invalid&quot;)) || response_statuscd.equals(&quot;error&quot;)" group="" groupedExpression="!(trcid.equals(&quot;invalid&quot;)) || response_statuscd.equals(&quot;error&quot;)" iff="false" isActive="false" isAutoGenerated="false" name="" type="If-Then">
+        <if-expr is_or="true">
+            <focus-ctd-cond attribute="trcid" operation="Equals">
+                <focus-ctd-cond-val value="invalid"/>
+            </focus-ctd-cond>
+        </if-expr>
+        <then-expr is_or="true">
+            <focus-ctd-cond attribute="response_statuscd" operation="Equals">
+                <focus-ctd-cond-val value="error"/>
+            </focus-ctd-cond>
+        </then-expr>
+    </restriction>
+    <restriction expression="!(userid.equals(&quot;invalid&quot;)) || response_statuscd.equals(&quot;error&quot;)" group="" groupedExpression="!(userid.equals(&quot;invalid&quot;)) || response_statuscd.equals(&quot;error&quot;)" iff="false" isActive="false" isAutoGenerated="false" name="" type="If-Then">
+        <if-expr is_or="true">
+            <focus-ctd-cond attribute="userid" operation="Equals">
+                <focus-ctd-cond-val value="invalid"/>
+            </focus-ctd-cond>
+        </if-expr>
+        <then-expr is_or="true">
+            <focus-ctd-cond attribute="response_statuscd" operation="Equals">
+                <focus-ctd-cond-val value="error"/>
+            </focus-ctd-cond>
+        </then-expr>
+    </restriction>
+    <restriction expression="!(useridtype.equals(&quot;invalid&quot;)) || response_statuscd.equals(&quot;error&quot;)" group="" groupedExpression="!(useridtype.equals(&quot;invalid&quot;)) || response_statuscd.equals(&quot;error&quot;)" iff="false" isActive="false" isAutoGenerated="false" name="" type="If-Then">
+        <if-expr is_or="true">
+            <focus-ctd-cond attribute="useridtype" operation="Equals">
+                <focus-ctd-cond-val value="invalid"/>
+            </focus-ctd-cond>
+        </if-expr>
+        <then-expr is_or="true">
+            <focus-ctd-cond attribute="response_statuscd" operation="Equals">
+                <focus-ctd-cond-val value="error"/>
+            </focus-ctd-cond>
+        </then-expr>
+    </restriction>
+    <restriction expression="!(secret.equals(&quot;invalid&quot;)) || response_statuscd.equals(&quot;error&quot;)" group="" groupedExpression="!(secret.equals(&quot;invalid&quot;)) || response_statuscd.equals(&quot;error&quot;)" iff="false" isActive="false" isAutoGenerated="false" name="" type="If-Then">
+        <if-expr is_or="true">
+            <focus-ctd-cond attribute="secret" operation="Equals">
+                <focus-ctd-cond-val value="invalid"/>
+            </focus-ctd-cond>
+        </if-expr>
+        <then-expr is_or="true">
+            <focus-ctd-cond attribute="response_statuscd" operation="Equals">
+                <focus-ctd-cond-val value="error"/>
+            </focus-ctd-cond>
+        </then-expr>
+    </restriction>
+    <restriction expression="!(version.equals(&quot;invalid&quot;)) || response_statuscd.equals(&quot;error&quot;)" group="" groupedExpression="!(version.equals(&quot;invalid&quot;)) || response_statuscd.equals(&quot;error&quot;)" iff="false" isActive="false" isAutoGenerated="false" name="" type="If-Then">
+        <if-expr is_or="true">
+            <focus-ctd-cond attribute="version" operation="Equals">
+                <focus-ctd-cond-val value="invalid"/>
+            </focus-ctd-cond>
+        </if-expr>
+        <then-expr is_or="true">
+            <focus-ctd-cond attribute="response_statuscd" operation="Equals">
+                <focus-ctd-cond-val value="error"/>
+            </focus-ctd-cond>
+        </then-expr>
+    </restriction>
+    <restriction expression="!(body_pymtmode.equals(&quot;invalid&quot;)) || response_statuscd.equals(&quot;error&quot;)" group="" groupedExpression="!(body_pymtmode.equals(&quot;invalid&quot;)) || response_statuscd.equals(&quot;error&quot;)" iff="false" isActive="false" isAutoGenerated="false" name="" type="If-Then">
+        <if-expr is_or="true">
+            <focus-ctd-cond attribute="body_pymtmode" operation="Equals">
+                <focus-ctd-cond-val value="invalid"/>
+            </focus-ctd-cond>
+        </if-expr>
+        <then-expr is_or="true">
+            <focus-ctd-cond attribute="response_statuscd" operation="Equals">
+                <focus-ctd-cond-val value="error"/>
+            </focus-ctd-cond>
+        </then-expr>
+    </restriction>
+    <restriction expression="!(body_freqtype.equals(&quot;invalid&quot;)) || response_statuscd.equals(&quot;error&quot;)" group="" groupedExpression="!(body_freqtype.equals(&quot;invalid&quot;)) || response_statuscd.equals(&quot;error&quot;)" iff="false" isActive="false" isAutoGenerated="false" name="" type="If-Then">
+        <if-expr is_or="true">
+            <focus-ctd-cond attribute="body_freqtype" operation="Equals">
+                <focus-ctd-cond-val value="invalid"/>
+            </focus-ctd-cond>
+        </if-expr>
+        <then-expr is_or="true">
+            <focus-ctd-cond attribute="response_statuscd" operation="Equals">
+                <focus-ctd-cond-val value="error"/>
+            </focus-ctd-cond>
+        </then-expr>
+    </restriction>
+    <restriction expression="!(body_recurfreq.equals(&quot;invalid&quot;)) || response_statuscd.equals(&quot;error&quot;)" group="" groupedExpression="!(body_recurfreq.equals(&quot;invalid&quot;)) || response_statuscd.equals(&quot;error&quot;)" iff="false" isActive="false" isAutoGenerated="false" name="" type="If-Then">
+        <if-expr is_or="true">
+            <focus-ctd-cond attribute="body_recurfreq" operation="Equals">
+                <focus-ctd-cond-val value="invalid"/>
+            </focus-ctd-cond>
+        </if-expr>
+        <then-expr is_or="true">
+            <focus-ctd-cond attribute="response_statuscd" operation="Equals">
+                <focus-ctd-cond-val value="error"/>
+            </focus-ctd-cond>
+        </then-expr>
+    </restriction>
+    <restriction expression="!(body_noofpymt.equals(&quot;invalid&quot;)) || response_statuscd.equals(&quot;error&quot;)" group="" groupedExpression="!(body_noofpymt.equals(&quot;invalid&quot;)) || response_statuscd.equals(&quot;error&quot;)" iff="false" isActive="false" isAutoGenerated="false" name="" type="If-Then">
+        <if-expr is_or="true">
+            <focus-ctd-cond attribute="body_noofpymt" operation="Equals">
+                <focus-ctd-cond-val value="invalid"/>
+            </focus-ctd-cond>
+        </if-expr>
+        <then-expr is_or="true">
+            <focus-ctd-cond attribute="response_statuscd" operation="Equals">
+                <focus-ctd-cond-val value="error"/>
+            </focus-ctd-cond>
+        </then-expr>
+    </restriction>
+    <restriction expression="!(body_remarks.equals(&quot;invalid&quot;)) || response_statuscd.equals(&quot;error&quot;)" group="" groupedExpression="!(body_remarks.equals(&quot;invalid&quot;)) || response_statuscd.equals(&quot;error&quot;)" iff="false" isActive="false" isAutoGenerated="false" name="" type="If-Then">
+        <if-expr is_or="true">
+            <focus-ctd-cond attribute="body_remarks" operation="Equals">
+                <focus-ctd-cond-val value="invalid"/>
+            </focus-ctd-cond>
+        </if-expr>
+        <then-expr is_or="true">
+            <focus-ctd-cond attribute="response_statuscd" operation="Equals">
+                <focus-ctd-cond-val value="error"/>
+            </focus-ctd-cond>
+        </then-expr>
+    </restriction>
+    <restriction expression="!(body_parentaccttype.equals(&quot;invalid&quot;)) || response_statuscd.equals(&quot;error&quot;)" group="" groupedExpression="!(body_parentaccttype.equals(&quot;invalid&quot;)) || response_statuscd.equals(&quot;error&quot;)" iff="false" isActive="false" isAutoGenerated="false" name="" type="If-Then">
+        <if-expr is_or="true">
+            <focus-ctd-cond attribute="body_parentaccttype" operation="Equals">
+                <focus-ctd-cond-val value="invalid"/>
+            </focus-ctd-cond>
+        </if-expr>
+        <then-expr is_or="true">
+            <focus-ctd-cond attribute="response_statuscd" operation="Equals">
+                <focus-ctd-cond-val value="error"/>
+            </focus-ctd-cond>
+        </then-expr>
+    </restriction>
+    <restriction expression="!(body_adaptiveauthstatus.equals(&quot;invalid&quot;)) || response_statuscd.equals(&quot;error&quot;)" group="" groupedExpression="!(body_adaptiveauthstatus.equals(&quot;invalid&quot;)) || response_statuscd.equals(&quot;error&quot;)" iff="false" isActive="false" isAutoGenerated="false" name="" type="If-Then">
+        <if-expr is_or="true">
+            <focus-ctd-cond attribute="body_adaptiveauthstatus" operation="Equals">
+                <focus-ctd-cond-val value="invalid"/>
+            </focus-ctd-cond>
+        </if-expr>
+        <then-expr is_or="true">
+            <focus-ctd-cond attribute="response_statuscd" operation="Equals">
+                <focus-ctd-cond-val value="error"/>
+            </focus-ctd-cond>
+        </then-expr>
+    </restriction>
+    <negative-combination>
+        <attr-value attribute="body_otpmedium" value="empty"/>
+    </negative-combination>
+    <negative-combination>
+        <attr-value attribute="body_otpmedium" value="invalid"/>
+    </negative-combination>
+    <negative-combination>
+        <attr-value attribute="body_griddtl_authcdchar1" value="invalid"/>
+    </negative-combination>
+    <negative-combination>
+        <attr-value attribute="version" value="invalid"/>
+    </negative-combination>
+    <negative-combination>
+        <attr-value attribute="body_txnamt" value="invalid"/>
+    </negative-combination>
+    <negative-combination>
+        <attr-value attribute="body_griddtl_authcdchar2" value="invalid"/>
+    </negative-combination>
+    <negative-combination>
+        <attr-value attribute="body_griddtl_authcdchar3" value="invalid"/>
+    </negative-combination>
+    <negative-combination>
+        <attr-value attribute="trcid" value="invalid"/>
+    </negative-combination>
+    <negative-combination>
+        <attr-value attribute="body_mpin" value="empty"/>
+    </negative-combination>
+    <negative-combination>
+        <attr-value attribute="body_mpin" value="invalid"/>
+    </negative-combination>
+    <negative-combination>
+        <attr-value attribute="body_griddtl_authchar2" value="invalid"/>
+    </negative-combination>
+    <negative-combination>
+        <attr-value attribute="body_griddtl_authchar1" value="invalid"/>
+    </negative-combination>
+    <negative-combination>
+        <attr-value attribute="body_payeedtl_banktype" value="invalid"/>
+    </negative-combination>
+    <negative-combination>
+        <attr-value attribute="body_griddtl_authchar3" value="invalid"/>
+    </negative-combination>
+    <negative-combination>
+        <attr-value attribute="body_secondauthmode" value="empty"/>
+    </negative-combination>
+    <negative-combination>
+        <attr-value attribute="body_secondauthmode" value="invalid"/>
+    </negative-combination>
+    <negative-combination>
+        <attr-value attribute="body_recurfreq" value="empty"/>
+    </negative-combination>
+    <negative-combination>
+        <attr-value attribute="body_recurfreq" value="invalid"/>
+    </negative-combination>
+    <negative-combination>
+        <attr-value attribute="body_payeedtl_fullnm" value="invalid"/>
+    </negative-combination>
+    <negative-combination>
+        <attr-value attribute="body_otpdtl_otp" value="empty"/>
+    </negative-combination>
+    <negative-combination>
+        <attr-value attribute="body_otpdtl_otp" value="invalid"/>
+    </negative-combination>
+    <negative-combination>
+        <attr-value attribute="head_requestdttm" value="invalid"/>
+    </negative-combination>
+    <negative-combination>
+        <attr-value attribute="response_statuscd" value="error"/>
+    </negative-combination>
+    <negative-combination>
+        <attr-value attribute="response_statuscd" value="invalid"/>
+    </negative-combination>
+    <negative-combination>
+        <attr-value attribute="body_useracctid" value="invalid"/>
+    </negative-combination>
+    <negative-combination>
+        <attr-value attribute="body_noofpymt" value="empty"/>
+    </negative-combination>
+    <negative-combination>
+        <attr-value attribute="body_noofpymt" value="invalid"/>
+    </negative-combination>
+    <negative-combination>
+        <attr-value attribute="body_payeedtl_regid" value="invalid"/>
+    </negative-combination>
+    <negative-combination>
+        <attr-value attribute="body_pymtmode" value="invalid"/>
+    </negative-combination>
+    <negative-combination>
+        <attr-value attribute="body_pymtdt" value="invalid"/>
+    </negative-combination>
+    <negative-combination>
+        <attr-value attribute="body_freqtype" value="invalid"/>
+    </negative-combination>
+    <negative-combination>
+        <attr-value attribute="body_firstauthmode" value="empty"/>
+    </negative-combination>
+    <negative-combination>
+        <attr-value attribute="body_firstauthmode" value="invalid"/>
+    </negative-combination>
+    <negative-combination>
+        <attr-value attribute="userid" value="invalid"/>
+    </negative-combination>
+    <negative-combination>
+        <attr-value attribute="useridtype" value="invalid"/>
+    </negative-combination>
+    <negative-combination>
+        <attr-value attribute="secret" value="invalid"/>
+    </negative-combination>
+    <negative-combination>
+        <attr-value attribute="response_txnstatus" value="failed"/>
+    </negative-combination>
+    <negative-combination>
+        <attr-value attribute="response_txnstatus" value="invalid"/>
+    </negative-combination>
+    <negative-combination>
+        <attr-value attribute="body_payeedtl_acctid" value="invalid"/>
+    </negative-combination>
+    <negative-combination>
+        <attr-value attribute="body_payeedtl_consumercd" value="invalid"/>
+    </negative-combination>
+    <negative-combination>
+        <attr-value attribute="body_payeedtl_ifsccd" value="empty"/>
+    </negative-combination>
+    <negative-combination>
+        <attr-value attribute="body_payeedtl_ifsccd" value="invalid"/>
+    </negative-combination>
+    <coverage-reqs-sets defaultCoverageRequirementsSet="default">
+        <coverage-reqs-set description="" name="default">
+            <coverage-req>
+                <attribute name="userid"/>
+                <attribute name="useridtype"/>
+                <attribute name="secret"/>
+                <attribute name="trcid"/>
+                <attribute name="version"/>
+                <attribute name="body_payeedtl_regid"/>
+                <attribute name="body_payeedtl_acctid"/>
+                <attribute name="body_payeedtl_consumercd"/>
+                <attribute name="body_payeedtl_banktype"/>
+                <attribute name="body_payeedtl_fullnm"/>
+                <attribute name="body_payeedtl_ifsccd"/>
+                <attribute name="body_firstauthmode"/>
+                <attribute name="body_secondauthmode"/>
+                <attribute name="body_otpmedium"/>
+                <attribute name="body_useracctid"/>
+                <attribute name="body_txnamt"/>
+                <attribute name="body_pymtmode"/>
+                <attribute name="body_freqtype"/>
+                <attribute name="body_pymtdt"/>
+                <attribute name="body_recurfreq"/>
+                <attribute name="body_noofpymt"/>
+                <attribute name="body_mpin"/>
+                <attribute name="body_griddtl_authchar1"/>
+                <attribute name="body_griddtl_authchar2"/>
+                <attribute name="body_griddtl_authchar3"/>
+                <attribute name="body_griddtl_authcdchar1"/>
+                <attribute name="body_griddtl_authcdchar2"/>
+                <attribute name="body_griddtl_authcdchar3"/>
+                <attribute name="body_otpdtl_otp"/>
+                <attribute name="head_requestdttm"/>
+                <attribute name="response_statuscd"/>
+                <attribute name="response_txnstatus"/>
+                <attribute name="body_ochsign"/>
+                <attribute name="body_remarks"/>
+                <attribute name="body_parentaccttype"/>
+                <attribute name="body_adaptiveauthstatus"/>
+                <coverage-goal coverage-goal-val="1"/>
+            </coverage-req>
+        </coverage-reqs-set>
+    </coverage-reqs-sets>
+    <neg-coverage-reqs-sets defaultCoverageRequirementsSet="SingleNegativeCoverageRequirementsSet" isAutoNegCoverageRequirements="true">
+        <coverage-reqs-set description="" name="SingleNegativeCoverageRequirementsSet">
+            <coverage-req>
+                <coverage-goal coverage-goal-val="1"/>
+                <negative-attribute-combination>
+                    <attribute name="body_otpmedium"/>
+                </negative-attribute-combination>
+            </coverage-req>
+            <coverage-req>
+                <coverage-goal coverage-goal-val="1"/>
+                <negative-attribute-combination>
+                    <attribute name="body_griddtl_authcdchar1"/>
+                </negative-attribute-combination>
+            </coverage-req>
+            <coverage-req>
+                <coverage-goal coverage-goal-val="1"/>
+                <negative-attribute-combination>
+                    <attribute name="version"/>
+                </negative-attribute-combination>
+            </coverage-req>
+            <coverage-req>
+                <coverage-goal coverage-goal-val="1"/>
+                <negative-attribute-combination>
+                    <attribute name="body_txnamt"/>
+                </negative-attribute-combination>
+            </coverage-req>
+            <coverage-req>
+                <coverage-goal coverage-goal-val="1"/>
+                <negative-attribute-combination>
+                    <attribute name="body_griddtl_authcdchar2"/>
+                </negative-attribute-combination>
+            </coverage-req>
+            <coverage-req>
+                <coverage-goal coverage-goal-val="1"/>
+                <negative-attribute-combination>
+                    <attribute name="body_griddtl_authcdchar3"/>
+                </negative-attribute-combination>
+            </coverage-req>
+            <coverage-req>
+                <coverage-goal coverage-goal-val="1"/>
+                <negative-attribute-combination>
+                    <attribute name="trcid"/>
+                </negative-attribute-combination>
+            </coverage-req>
+            <coverage-req>
+                <coverage-goal coverage-goal-val="1"/>
+                <negative-attribute-combination>
+                    <attribute name="body_mpin"/>
+                </negative-attribute-combination>
+            </coverage-req>
+            <coverage-req>
+                <coverage-goal coverage-goal-val="1"/>
+                <negative-attribute-combination>
+                    <attribute name="body_griddtl_authchar2"/>
+                </negative-attribute-combination>
+            </coverage-req>
+            <coverage-req>
+                <coverage-goal coverage-goal-val="1"/>
+                <negative-attribute-combination>
+                    <attribute name="body_griddtl_authchar1"/>
+                </negative-attribute-combination>
+            </coverage-req>
+            <coverage-req>
+                <coverage-goal coverage-goal-val="1"/>
+                <negative-attribute-combination>
+                    <attribute name="body_payeedtl_banktype"/>
+                </negative-attribute-combination>
+            </coverage-req>
+            <coverage-req>
+                <coverage-goal coverage-goal-val="1"/>
+                <negative-attribute-combination>
+                    <attribute name="body_griddtl_authchar3"/>
+                </negative-attribute-combination>
+            </coverage-req>
+            <coverage-req>
+                <coverage-goal coverage-goal-val="1"/>
+                <negative-attribute-combination>
+                    <attribute name="body_secondauthmode"/>
+                </negative-attribute-combination>
+            </coverage-req>
+            <coverage-req>
+                <coverage-goal coverage-goal-val="1"/>
+                <negative-attribute-combination>
+                    <attribute name="body_recurfreq"/>
+                </negative-attribute-combination>
+            </coverage-req>
+            <coverage-req>
+                <coverage-goal coverage-goal-val="1"/>
+                <negative-attribute-combination>
+                    <attribute name="body_payeedtl_fullnm"/>
+                </negative-attribute-combination>
+            </coverage-req>
+            <coverage-req>
+                <coverage-goal coverage-goal-val="1"/>
+                <negative-attribute-combination>
+                    <attribute name="body_otpdtl_otp"/>
+                </negative-attribute-combination>
+            </coverage-req>
+            <coverage-req>
+                <coverage-goal coverage-goal-val="1"/>
+                <negative-attribute-combination>
+                    <attribute name="head_requestdttm"/>
+                </negative-attribute-combination>
+            </coverage-req>
+            <coverage-req>
+                <coverage-goal coverage-goal-val="1"/>
+                <negative-attribute-combination>
+                    <attribute name="response_statuscd"/>
+                </negative-attribute-combination>
+            </coverage-req>
+            <coverage-req>
+                <coverage-goal coverage-goal-val="1"/>
+                <negative-attribute-combination>
+                    <attribute name="body_useracctid"/>
+                </negative-attribute-combination>
+            </coverage-req>
+            <coverage-req>
+                <coverage-goal coverage-goal-val="1"/>
+                <negative-attribute-combination>
+                    <attribute name="body_noofpymt"/>
+                </negative-attribute-combination>
+            </coverage-req>
+            <coverage-req>
+                <coverage-goal coverage-goal-val="1"/>
+                <negative-attribute-combination>
+                    <attribute name="body_payeedtl_regid"/>
+                </negative-attribute-combination>
+            </coverage-req>
+            <coverage-req>
+                <coverage-goal coverage-goal-val="1"/>
+                <negative-attribute-combination>
+                    <attribute name="body_pymtmode"/>
+                </negative-attribute-combination>
+            </coverage-req>
+            <coverage-req>
+                <coverage-goal coverage-goal-val="1"/>
+                <negative-attribute-combination>
+                    <attribute name="body_pymtdt"/>
+                </negative-attribute-combination>
+            </coverage-req>
+            <coverage-req>
+                <coverage-goal coverage-goal-val="1"/>
+                <negative-attribute-combination>
+                    <attribute name="body_freqtype"/>
+                </negative-attribute-combination>
+            </coverage-req>
+            <coverage-req>
+                <coverage-goal coverage-goal-val="1"/>
+                <negative-attribute-combination>
+                    <attribute name="body_firstauthmode"/>
+                </negative-attribute-combination>
+            </coverage-req>
+            <coverage-req>
+                <coverage-goal coverage-goal-val="1"/>
+                <negative-attribute-combination>
+                    <attribute name="userid"/>
+                </negative-attribute-combination>
+            </coverage-req>
+            <coverage-req>
+                <coverage-goal coverage-goal-val="1"/>
+                <negative-attribute-combination>
+                    <attribute name="useridtype"/>
+                </negative-attribute-combination>
+            </coverage-req>
+            <coverage-req>
+                <coverage-goal coverage-goal-val="1"/>
+                <negative-attribute-combination>
+                    <attribute name="secret"/>
+                </negative-attribute-combination>
+            </coverage-req>
+            <coverage-req>
+                <coverage-goal coverage-goal-val="1"/>
+                <negative-attribute-combination>
+                    <attribute name="response_txnstatus"/>
+                </negative-attribute-combination>
+            </coverage-req>
+            <coverage-req>
+                <coverage-goal coverage-goal-val="1"/>
+                <negative-attribute-combination>
+                    <attribute name="body_payeedtl_acctid"/>
+                </negative-attribute-combination>
+            </coverage-req>
+            <coverage-req>
+                <coverage-goal coverage-goal-val="1"/>
+                <negative-attribute-combination>
+                    <attribute name="body_payeedtl_consumercd"/>
+                </negative-attribute-combination>
+            </coverage-req>
+            <coverage-req>
+                <coverage-goal coverage-goal-val="1"/>
+                <negative-attribute-combination>
+                    <attribute name="body_payeedtl_ifsccd"/>
+                </negative-attribute-combination>
+            </coverage-req>
+        </coverage-reqs-set>
+    </neg-coverage-reqs-sets>
+    <focus-ctd-decoration decorationName="Web" decorationType="cucumberDecoration" isActiveDecoration="true">
+        <focus-ctd-trigger appliance="FIRST_TEST" is_or="false" name="7878" negative="false" suppressNewLine="false" triggerType="Feature">
+            <focus-ctd-single-template>
+                <focus-ctd-template text="7878"/>
+            </focus-ctd-single-template>
+        </focus-ctd-trigger>
+        <focus-ctd-trigger appliance="ALWAYS" is_or="false" name="1" negative="false" suppressNewLine="false" triggerType="Scenario">
+            <focus-ctd-single-template>
+                <focus-ctd-template text="&lt;test_number&gt;"/>
+            </focus-ctd-single-template>
+        </focus-ctd-trigger>
+        <focus-ctd-trigger appliance="ALWAYS" is_or="false" name="2" negative="false" suppressNewLine="false" triggerType="Steps">
+            <focus-ctd-cucumber-steps-template>
+                <cucumber-step actionName="pageRefresh" additionalInfo="" category="NavigationalCategory" stepType="Given">
+                    <focus-ctd-template text="I refresh page"/>
+                </cucumber-step>
+                <cucumber-step actionName="addNewWaitSeconds" additionalInfo="" category="CommonInputTypeCategory" stepType="And">
+                    <focus-ctd-template text="I wait for &quot;5&quot; seconds"/>
+                    <actionParameter data="&quot;5&quot;" dataSource="Literal"/>
+                </cucumber-step>
+                <cucumber-step actionName="captureScreenshot" additionalInfo="" category="CaptureScreenShotCategory" stepType="And">
+                    <focus-ctd-template text="I take screenshot"/>
+                </cucumber-step>
+                <cucumber-step actionName="addNewWaitSeconds" additionalInfo="" category="CommonInputTypeCategory" stepType="And">
+                    <focus-ctd-template text="I wait for &quot;5&quot; seconds"/>
+                    <actionParameter data="&quot;5&quot;" dataSource="Literal"/>
+                </cucumber-step>
+                <cucumber-step actionName="captureScreenshot" additionalInfo="" category="CaptureScreenShotCategory" stepType="And">
+                    <focus-ctd-template text="I take screenshot"/>
+                </cucumber-step>
+                <cucumber-step actionName="addNewWaitSeconds" additionalInfo="" category="CommonInputTypeCategory" stepType="And">
+                    <focus-ctd-template text="I wait for &quot;5&quot; seconds"/>
+                    <actionParameter data="&quot;5&quot;" dataSource="Literal"/>
+                </cucumber-step>
+                <cucumber-step actionName="captureScreenshot" additionalInfo="" category="CaptureScreenShotCategory" stepType="And">
+                    <focus-ctd-template text="I take screenshot"/>
+                </cucumber-step>
+                <cucumber-step actionName="runHighLevelCustomFunction" additionalInfo="" category="CommonCustomCodeCategory" stepType="And">
+                    <focus-ctd-template text="hl_888"/>
+                    <actionParameter data="&quot;hl_888&quot;" dataSource="Literal"/>
+                </cucumber-step>
+            </focus-ctd-cucumber-steps-template>
+        </focus-ctd-trigger>
+    </focus-ctd-decoration>
+    <focus-ctd-decoration decorationName="DefaultTestCaseNameDecoration" decorationType="testCaseName" isActiveDecoration="false"/>
+    <focus-ctd-decoration decorationName="DefaultFreeStyleDecoration" decorationType="freeStyle" isActiveDecoration="false"/>
+    <focus-ctd-decoration decorationName="DefaultCucumberDecoration" decorationType="cucumberDecoration" isActiveDecoration="false"/>
+    <focus-ctd-decoration decorationName="DefaultStructuredDecoration" decorationType="structuredDecoration" isActiveDecoration="false"/>
+    <defaultParentDetails parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername=""/>
+    <deactivates/>
+    <attrs-to-delete/>
+    <pool_comments/>
+    <db-dependencies/>
+    <focus-ctd-model-sync>
+        <focus-ctd-model-sync-mult/>
+        <focus-ctd-model-sync-na/>
+    </focus-ctd-model-sync>
+</focus-model>
