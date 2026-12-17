@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE focus-model [
+]>
+<!--Test--><focus-model auxDataFilesFolder="" classifyAttributesEnabled="false" frea_ai_smart_comment="" inputOutput="false" manual="true">
+    <model-identification modelTag="@DemoApp @1 @DemoApp_test @OldProd">
+        <model-identification-field name="Application Name" partOfTag="true" value="DemoApp"/>
+        <model-identification-field name="Application code version #" partOfTag="true" value="1"/>
+        <model-identification-field name="Application Function" partOfTag="true" value="DemoApp_test"/>
+        <model-identification-field name="Updated Reason" partOfTag="false" value="New Model"/>
+        <model-identification-field name="Created By" partOfTag="false" value="azra.dhalayat@in.ibm.com"/>
+        <model-identification-field name="Created Date and Time" partOfTag="false" value="25 Jan 2019 12:04:24"/>
+        <model-identification-field name="Updated By" partOfTag="false" value="madhu.shambhavi.gouni"/>
+        <model-identification-field name="Updated Date and Time" partOfTag="false" value="17 Dec 2026 14:00:20"/>
+        <model-identification-field name="Application Sub Function" partOfTag="true" value="OldProd"/>
+        <model-identification-field name="Test Stage" partOfTag="false" value=""/>
+        <model-identification-field name="Criticality" partOfTag="false" value=""/>
+        <model-identification-field name="Project" partOfTag="false" value=""/>
+        <model-identification-field name="Epic" partOfTag="false" value=""/>
+        <model-identification-field name="Feature" partOfTag="false" value=""/>
+        <model-identification-field name="User Story" partOfTag="false" value=""/>
+        <model-identification-field name="Git Comments" partOfTag="false" value=""/>
+        <model-identification-field name="Use attribute pool" partOfTag="false" value="true"/>
+    </model-identification>
+    <attribute attr_class="NONE" dependencies="false" description="first name of the user" group="" iotype="NEITHER" name="firstname" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@DemoApp @1 @DemoApp_test @OldProd" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+        <value name="Edward" neg-value="false" weight="1"/>
+    </attribute>
+    <attribute attr_class="NONE" dependencies="false" description="last name of the user" group="" iotype="NEITHER" name="lastname" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@DemoApp @1 @DemoApp_test @OldProd" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+        <value name="Smith" neg-value="false" weight="1"/>
+    </attribute>
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="gitTest" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@DemoApp @1 @DemoApp_test @OldProd" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+        <value name="sample" neg-value="false" weight="1"/>
+    </attribute>
+    <coverage-reqs-sets defaultCoverageRequirementsSet="test">
+        <coverage-reqs-set description="test" name="test">
+            <coverage-req>
+                <attribute name="firstname"/>
+                <attribute name="lastname"/>
+                <coverage-goal coverage-goal-val="1"/>
+            </coverage-req>
+        </coverage-reqs-set>
+    </coverage-reqs-sets>
+    <neg-coverage-reqs-sets defaultCoverageRequirementsSet="SingleNegativeCoverageRequirementsSet" isAutoNegCoverageRequirements="true">
+        <coverage-reqs-set description="" name="SingleNegativeCoverageRequirementsSet"/>
+    </neg-coverage-reqs-sets>
+    <focus-ctd-decoration decorationName="Web" decorationType="cucumberDecoration" isActiveDecoration="true">
+        <focus-ctd-trigger appliance="FIRST_TEST" is_or="false" name="Simple flow sub" negative="false" suppressNewLine="false" triggerType="Feature">
+            <focus-ctd-single-template>
+                <focus-ctd-template text="Simple flow sub"/>
+            </focus-ctd-single-template>
+        </focus-ctd-trigger>
+        <focus-ctd-trigger appliance="ALWAYS" is_or="false" name="sub scenario" negative="false" suppressNewLine="false" triggerType="Scenario">
+            <focus-ctd-single-template>
+                <focus-ctd-template text="change scenario"/>
+            </focus-ctd-single-template>
+        </focus-ctd-trigger>
+        <focus-ctd-trigger appliance="ALWAYS" is_or="false" name="Sub Step 1" negative="false" suppressNewLine="false" triggerType="Steps">
+            <focus-ctd-cucumber-steps-template>
+                <cucumber-step actionName="navigateTo" additionalInfo="" category="NavigationalCategory" stepType="Given">
+                    <focus-ctd-template text="I navigate to &quot;http://simplephil-webtesting.blogspot.in/&quot;"/>
+                    <actionParameter data="&quot;http://simplephil-webtesting.blogspot.in/&quot;" dataSource="Literal"/>
+                </cucumber-step>
+                <cucumber-step actionName="populateTextField" additionalInfo="" category="InputTypeCategory" stepType="And">
+                    <focus-ctd-template text="I enter into input field &quot;[Search]&quot; the value &quot;Good Day&quot;"/>
+                    <actionParameter data="&quot;[Search]&quot;" dataSource="UIControl"/>
+                    <actionParameter data="&quot;Good Day&quot;" dataSource="Literal"/>
+                </cucumber-step>
+                <cucumber-step actionName="addWaitSeconds" additionalInfo="" category="CommonInputTypeCategory" stepType="And">
+                    <focus-ctd-template text="I add wait seconds of &quot;2&quot;"/>
+                    <actionParameter data="&quot;2&quot;" dataSource="Literal"/>
+                </cucumber-step>
+            </focus-ctd-cucumber-steps-template>
+        </focus-ctd-trigger>
+    </focus-ctd-decoration>
+    <focus-ctd-decoration decorationName="DefaultTestCaseNameDecoration" decorationType="testCaseName" isActiveDecoration="false"/>
+    <focus-ctd-decoration decorationName="DefaultFreeStyleDecoration" decorationType="freeStyle" isActiveDecoration="false"/>
+    <focus-ctd-decoration decorationName="DefaultCucumberDecoration" decorationType="cucumberDecoration" isActiveDecoration="false"/>
+    <focus-ctd-decoration decorationName="DefaultStructuredDecoration" decorationType="structuredDecoration" isActiveDecoration="false"/>
+    <defaultParentDetails parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername=""/>
+    <deactivates/>
+    <attrs-to-delete/>
+    <pool_comments/>
+    <db-dependencies/>
+    <focus-ctd-model-sync>
+        <focus-ctd-model-sync-mult/>
+        <focus-ctd-model-sync-na/>
+    </focus-ctd-model-sync>
+</focus-model>
