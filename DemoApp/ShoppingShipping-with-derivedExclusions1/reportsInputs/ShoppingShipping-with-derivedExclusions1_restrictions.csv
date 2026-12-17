@@ -1,0 +1,9 @@
+﻿Id,Type,Description,Group,Simplified Expression,Restriction,Requirements,Active
+9,"EXCLUSION","01 Mar 12 08:02:38 0","","if OrderDeliveryTimeframe equals ""immediate"" then OrderShipping is different from ""sea""","OrderDeliveryTimeframe.equals(""immediate"") && OrderShipping.equals(""sea"")","",true
+10,"EXCLUSION","01 Mar 12 08:02:46 0","","if OrderDeliveryTimeframe equals ""immediate"" then OrderShipping is different from ""ground""","OrderDeliveryTimeframe.equals(""immediate"") && OrderShipping.equals(""ground"")","",true
+11,"EXCLUSION","01 Mar 12 08:02:53 0","","if OrderDeliveryTimeframe equals ""oneWeek"" then OrderShipping is different from ""sea""","OrderDeliveryTimeframe.equals(""oneWeek"") && OrderShipping.equals(""sea"")","",true
+12,"EXCLUSION","01 Mar 12 08:03:01 0","","if OrderDeliveryTimeframe equals ""oneMonth"" then OrderShipping is different from ""air""","OrderDeliveryTimeframe.equals(""oneMonth"") && OrderShipping.equals(""air"")","",true
+13,"EXCLUSION","15 Apr 13 02:36:01 0","","if OrderShippingDestination equals ""domestic"" then OrderShipping is different from ""sea""","OrderShippingDestination.equals(""domestic"") && OrderShipping.equals(""sea"")","",true
+14,"EXCLUSION","15 Apr 13 02:36:52 0","","if OrderShippingDestination equals ""foreign"" then OrderPricingScheme is different from ""scheme3""","OrderShippingDestination.equals(""foreign"") && OrderPricingScheme.equals(""scheme3"")","",true
+15,"IF_THEN","","","if OrderPricingScheme equals ""scheme2"" then OrderPricingScheme equals ""scheme2"" and OrderShippingDestination equals ""domestic""","[OrderPricingScheme == ""scheme2""] ==> [(OrderPricingScheme == ""scheme2"") AND (OrderShippingDestination == ""domestic"")]","",true
+22,"IF_THEN","","","if ItemStockStatus equals ""validInStock"" then OrderShippingDestination equals ""domestic""","[ItemStockStatus == ""validInStock""] ==> [OrderShippingDestination == ""domestic""]","doc1.123abc",true

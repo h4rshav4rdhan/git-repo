@@ -1,0 +1,24 @@
+@DemoApp @s @DemoApp_test @dxxx3
+Feature: F12
+Scenario Outline: Test Template<test_number>
+Given I add wait seconds of "2"
+Examples:
+ | test_number |
+ | 1 |
+ | 2 |
+ | 3 |
+ | 4 |
+ | 5 |
+ | 6 |
+ | 7 |
+ | 8 |
+ | 9 |
+ | 10 |
+ | 11 |
+ | 12 |
+ | 13 |
+ | 14 |
+ | 15 |
+ | 16 |
+ | 17 |
+ | 18 |
