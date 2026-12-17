@@ -1,0 +1,1132 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE focus-model [
+]>
+<!----><focus-model auxDataFilesFolder="" classifyAttributesEnabled="false" frea_ai_smart_comment="" inputOutput="false" manual="true">
+    <model-identification modelTag="@DemoApp @2 @DemoApp_testfunc @agentic_generated">
+        <model-identification-field name="Application Name" partOfTag="true" value="DemoApp"/>
+        <model-identification-field name="Application code version #" partOfTag="true" value="2"/>
+        <model-identification-field name="Application Function" partOfTag="true" value="DemoApp_testfunc"/>
+        <model-identification-field name="Updated Reason" partOfTag="false" value="New Model"/>
+        <model-identification-field name="Created By" partOfTag="false" value="harshini.grandhe_temp"/>
+        <model-identification-field name="Created Date and Time" partOfTag="false" value="27 Aug 2026 14:51:28"/>
+        <model-identification-field name="Updated By" partOfTag="false" value="vijayalakshmi.patil1"/>
+        <model-identification-field name="Updated Date and Time" partOfTag="false" value="17 Dec 2026 08:00:38"/>
+        <model-identification-field name="Application Sub Function" partOfTag="true" value="agentic_generated"/>
+        <model-identification-field name="Test Stage" partOfTag="false" value="teststage"/>
+        <model-identification-field name="Criticality" partOfTag="false" value=""/>
+        <model-identification-field name="Project" partOfTag="false" value=""/>
+        <model-identification-field name="Epic" partOfTag="false" value=""/>
+        <model-identification-field name="Feature" partOfTag="false" value=""/>
+        <model-identification-field name="User Story" partOfTag="false" value=""/>
+        <model-identification-field name="Git Comments" partOfTag="false" value=""/>
+        <model-identification-field name="Use attribute pool" partOfTag="false" value="true"/>
+    </model-identification>
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="page_load_status" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@DemoApp @2 @DemoApp_testfunc @agentic_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+        <value name="success" neg-value="false" weight="0"/>
+        <value name="failure" neg-value="false" weight="0"/>
+        <requirement ID="MakeMyTrip_HomePage_User_Story_1"/>
+    </attribute>
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="travel_category" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@DemoApp @2 @DemoApp_testfunc @agentic_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+        <value name="flights" neg-value="false" weight="0"/>
+        <value name="hotels" neg-value="false" weight="0"/>
+        <value name="homestays_villas" neg-value="false" weight="0"/>
+        <value name="holiday_packages" neg-value="false" weight="0"/>
+        <value name="trains" neg-value="false" weight="0"/>
+        <value name="buses" neg-value="false" weight="0"/>
+        <value name="cabs" neg-value="false" weight="0"/>
+        <value name="forex" neg-value="false" weight="0"/>
+        <value name="travel_insurance" neg-value="false" weight="0"/>
+        <requirement ID="MakeMyTrip_HomePage_User_Story_2"/>
+    </attribute>
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="flight_search_widget_trip_type" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@DemoApp @2 @DemoApp_testfunc @agentic_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+        <value name="oneway" neg-value="false" weight="0"/>
+        <value name="roundtrip" neg-value="false" weight="0"/>
+        <value name="multicity" neg-value="false" weight="0"/>
+        <requirement ID="MakeMyTrip_HomePage_User_Story_2"/>
+    </attribute>
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="city_field_validity" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@DemoApp @2 @DemoApp_testfunc @agentic_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+        <value name="valid" neg-value="false" weight="0"/>
+        <value name="invalid" neg-value="true" weight="0"/>
+        <requirement ID="MakeMyTrip_HomePage_User_Story_2"/>
+    </attribute>
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="date_field_validity" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@DemoApp @2 @DemoApp_testfunc @agentic_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+        <value name="valid" neg-value="false" weight="0"/>
+        <value name="invalid" neg-value="true" weight="0"/>
+        <requirement ID="MakeMyTrip_HomePage_User_Story_2"/>
+    </attribute>
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="traveller_selector_validity" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@DemoApp @2 @DemoApp_testfunc @agentic_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+        <value name="valid" neg-value="false" weight="0"/>
+        <value name="invalid" neg-value="true" weight="0"/>
+        <value name="notapplicable" neg-value="false" weight="0"/>
+        <requirement ID="MakeMyTrip_HomePage_User_Story_2"/>
+    </attribute>
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="hotel_destination_validity" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@DemoApp @2 @DemoApp_testfunc @agentic_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+        <value name="valid" neg-value="false" weight="0"/>
+        <value name="invalid" neg-value="true" weight="0"/>
+        <requirement ID="MakeMyTrip_HomePage_User_Story_2"/>
+    </attribute>
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="train_station_selection_validity" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@DemoApp @2 @DemoApp_testfunc @agentic_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+        <value name="valid" neg-value="false" weight="0"/>
+        <value name="invalid" neg-value="true" weight="0"/>
+        <requirement ID="MakeMyTrip_HomePage_User_Story_2"/>
+    </attribute>
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="bus_source_destination_validity" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@DemoApp @2 @DemoApp_testfunc @agentic_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+        <value name="valid" neg-value="false" weight="0"/>
+        <value name="invalid" neg-value="true" weight="0"/>
+        <requirement ID="MakeMyTrip_HomePage_User_Story_2"/>
+    </attribute>
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="cab_service_type" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@DemoApp @2 @DemoApp_testfunc @agentic_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+        <value name="outstation" neg-value="false" weight="0"/>
+        <value name="airport_transfer" neg-value="false" weight="0"/>
+        <value name="hourly_rental" neg-value="false" weight="0"/>
+        <requirement ID="MakeMyTrip_HomePage_User_Story_2"/>
+    </attribute>
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="category_switching_status" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@DemoApp @2 @DemoApp_testfunc @agentic_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+        <value name="success" neg-value="false" weight="0"/>
+        <value name="failure" neg-value="false" weight="0"/>
+        <requirement ID="MakeMyTrip_HomePage_User_Story_3"/>
+    </attribute>
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="footer_links_visibility" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@DemoApp @2 @DemoApp_testfunc @agentic_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+        <value name="visible" neg-value="false" weight="0"/>
+        <value name="notvisible" neg-value="false" weight="0"/>
+        <requirement ID="MakeMyTrip_HomePage_User_Story_2"/>
+    </attribute>
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="footer_links_accessibility" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@DemoApp @2 @DemoApp_testfunc @agentic_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+        <value name="accessible" neg-value="false" weight="0"/>
+        <value name="notaccessible" neg-value="false" weight="0"/>
+        <requirement ID="MakeMyTrip_HomePage_User_Story_3"/>
+    </attribute>
+    <restriction expression="!(city_field_validity.equals(&quot;invalid&quot;)) || traveller_selector_validity.equals(&quot;notapplicable&quot;)" group="" groupedExpression="!(city_field_validity.equals(&quot;invalid&quot;)) || traveller_selector_validity.equals(&quot;notapplicable&quot;)" iff="false" isActive="false" isAutoGenerated="false" name="" type="If-Then">
+        <requirement ID="MakeMyTrip_HomePage_User_Story_2"/>
+        <if-expr is_or="false">
+            <focus-ctd-cond attribute="city_field_validity" operation="Equals">
+                <focus-ctd-cond-val value="invalid"/>
+            </focus-ctd-cond>
+        </if-expr>
+        <then-expr is_or="false">
+            <focus-ctd-cond attribute="traveller_selector_validity" operation="Equals">
+                <focus-ctd-cond-val value="notapplicable"/>
+            </focus-ctd-cond>
+        </then-expr>
+    </restriction>
+    <restriction expression="!(date_field_validity.equals(&quot;invalid&quot;)) || traveller_selector_validity.equals(&quot;notapplicable&quot;)" group="" groupedExpression="!(date_field_validity.equals(&quot;invalid&quot;)) || traveller_selector_validity.equals(&quot;notapplicable&quot;)" iff="false" isActive="false" isAutoGenerated="false" name="" type="If-Then">
+        <requirement ID="MakeMyTrip_HomePage_User_Story_2"/>
+        <if-expr is_or="false">
+            <focus-ctd-cond attribute="date_field_validity" operation="Equals">
+                <focus-ctd-cond-val value="invalid"/>
+            </focus-ctd-cond>
+        </if-expr>
+        <then-expr is_or="false">
+            <focus-ctd-cond attribute="traveller_selector_validity" operation="Equals">
+                <focus-ctd-cond-val value="notapplicable"/>
+            </focus-ctd-cond>
+        </then-expr>
+    </restriction>
+    <restriction expression="null" group="" groupedExpression="null" isActive="false" isAutoGenerated="false" name="" type="Exclusion">
+        <requirement ID="MakeMyTrip_HomePage_User_Story_2"/>
+    </restriction>
+    <restriction expression="!(train_station_selection_validity.equals(&quot;invalid&quot;)) || traveller_selector_validity.equals(&quot;notapplicable&quot;)" group="" groupedExpression="!(train_station_selection_validity.equals(&quot;invalid&quot;)) || traveller_selector_validity.equals(&quot;notapplicable&quot;)" iff="false" isActive="false" isAutoGenerated="false" name="" type="If-Then">
+        <requirement ID="MakeMyTrip_HomePage_User_Story_2"/>
+        <if-expr is_or="false">
+            <focus-ctd-cond attribute="train_station_selection_validity" operation="Equals">
+                <focus-ctd-cond-val value="invalid"/>
+            </focus-ctd-cond>
+        </if-expr>
+        <then-expr is_or="false">
+            <focus-ctd-cond attribute="traveller_selector_validity" operation="Equals">
+                <focus-ctd-cond-val value="notapplicable"/>
+            </focus-ctd-cond>
+        </then-expr>
+    </restriction>
+    <negative-combination>
+        <attr-value attribute="bus_source_destination_validity" value="invalid"/>
+    </negative-combination>
+    <negative-combination>
+        <attr-value attribute="date_field_validity" value="invalid"/>
+    </negative-combination>
+    <negative-combination>
+        <attr-value attribute="hotel_destination_validity" value="invalid"/>
+    </negative-combination>
+    <negative-combination>
+        <attr-value attribute="city_field_validity" value="invalid"/>
+    </negative-combination>
+    <negative-combination>
+        <attr-value attribute="train_station_selection_validity" value="invalid"/>
+    </negative-combination>
+    <negative-combination>
+        <attr-value attribute="traveller_selector_validity" value="invalid"/>
+    </negative-combination>
+    <requirements-collection>
+        <requirement-node Ambiguity="" Complexity="Simple" DocumentName="" Keywords="" Ranking="2147483647" RequirementDescription="" RequirementId="MakeMyTrip_HomePage_User_Story_2" Restrictions=""/>
+        <requirement-node Ambiguity="" Complexity="Simple" DocumentName="" Keywords="" Ranking="2147483647" RequirementDescription="" RequirementId="MakeMyTrip_HomePage_User_Story_1" Restrictions=""/>
+        <requirement-node Ambiguity="" Complexity="Simple" DocumentName="" Keywords="" Ranking="2147483647" RequirementDescription="" RequirementId="MakeMyTrip_HomePage_User_Story_3" Restrictions=""/>
+    </requirements-collection>
+    <coverage-reqs-sets defaultCoverageRequirementsSet="Default">
+        <coverage-reqs-set description="" name="Default">
+            <coverage-req>
+                <attribute name="page_load_status"/>
+                <attribute name="travel_category"/>
+                <attribute name="flight_search_widget_trip_type"/>
+                <attribute name="city_field_validity"/>
+                <attribute name="date_field_validity"/>
+                <attribute name="traveller_selector_validity"/>
+                <attribute name="hotel_destination_validity"/>
+                <attribute name="train_station_selection_validity"/>
+                <attribute name="bus_source_destination_validity"/>
+                <attribute name="cab_service_type"/>
+                <attribute name="category_switching_status"/>
+                <attribute name="footer_links_visibility"/>
+                <attribute name="footer_links_accessibility"/>
+                <coverage-goal coverage-goal-val="1"/>
+            </coverage-req>
+        </coverage-reqs-set>
+    </coverage-reqs-sets>
+    <neg-coverage-reqs-sets defaultCoverageRequirementsSet="SingleNegativeCoverageRequirementsSet" isAutoNegCoverageRequirements="true">
+        <coverage-reqs-set description="" name="SingleNegativeCoverageRequirementsSet">
+            <coverage-req>
+                <coverage-goal coverage-goal-val="1"/>
+                <negative-attribute-combination>
+                    <attribute name="bus_source_destination_validity"/>
+                </negative-attribute-combination>
+            </coverage-req>
+            <coverage-req>
+                <coverage-goal coverage-goal-val="1"/>
+                <negative-attribute-combination>
+                    <attribute name="date_field_validity"/>
+                </negative-attribute-combination>
+            </coverage-req>
+            <coverage-req>
+                <coverage-goal coverage-goal-val="1"/>
+                <negative-attribute-combination>
+                    <attribute name="hotel_destination_validity"/>
+                </negative-attribute-combination>
+            </coverage-req>
+            <coverage-req>
+                <coverage-goal coverage-goal-val="1"/>
+                <negative-attribute-combination>
+                    <attribute name="city_field_validity"/>
+                </negative-attribute-combination>
+            </coverage-req>
+            <coverage-req>
+                <coverage-goal coverage-goal-val="1"/>
+                <negative-attribute-combination>
+                    <attribute name="train_station_selection_validity"/>
+                </negative-attribute-combination>
+            </coverage-req>
+            <coverage-req>
+                <coverage-goal coverage-goal-val="1"/>
+                <negative-attribute-combination>
+                    <attribute name="traveller_selector_validity"/>
+                </negative-attribute-combination>
+            </coverage-req>
+        </coverage-reqs-set>
+    </neg-coverage-reqs-sets>
+    <focus-ctd-decoration decorationName="Web" decorationType="cucumberDecoration" isActiveDecoration="true"/>
+    <focus-ctd-decoration decorationName="DefaultTestCaseNameDecoration" decorationType="testCaseName" isActiveDecoration="false"/>
+    <focus-ctd-decoration decorationName="DefaultFreeStyleDecoration" decorationType="freeStyle" isActiveDecoration="false"/>
+    <focus-ctd-decoration decorationName="DefaultCucumberDecoration" decorationType="cucumberDecoration" isActiveDecoration="false"/>
+    <focus-ctd-decoration decorationName="DefaultStructuredDecoration" decorationType="structuredDecoration" isActiveDecoration="false">
+        <focus-ctd-trigger appliance="ALWAYS" is_or="false" name="test case id-1" negative="false" suppressNewLine="false" triggerType="TEST_CASE_ID">
+            <focus-ctd-single-template>
+                <focus-ctd-template text="TC1"/>
+            </focus-ctd-single-template>
+            <focus-ctd-cond attribute="page_load_status" operation="Equals">
+                <focus-ctd-cond-val value="success"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="travel_category" operation="Equals">
+                <focus-ctd-cond-val value="cabs"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="flight_search_widget_trip_type" operation="Equals">
+                <focus-ctd-cond-val value="oneway"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="city_field_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="date_field_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="traveller_selector_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="hotel_destination_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="train_station_selection_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="bus_source_destination_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="cab_service_type" operation="Equals">
+                <focus-ctd-cond-val value="airport_transfer"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="category_switching_status" operation="Equals">
+                <focus-ctd-cond-val value="success"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="footer_links_visibility" operation="Equals">
+                <focus-ctd-cond-val value="visible"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="footer_links_accessibility" operation="Equals">
+                <focus-ctd-cond-val value="accessible"/>
+            </focus-ctd-cond>
+        </focus-ctd-trigger>
+        <focus-ctd-trigger appliance="ALWAYS" is_or="false" name="testcase-1" negative="false" suppressNewLine="false" triggerType="Test_Case_Name">
+            <requirement ID="MakeMyTrip_HomePage_User_Story_1"/>
+            <requirement ID="MakeMyTrip_HomePage_User_Story_2"/>
+            <requirement ID="MakeMyTrip_HomePage_User_Story_3"/>
+            <focus-ctd-single-template>
+                <focus-ctd-template text="Validate MakeMyTrip Home Page Functionality for Cabs Booking with Airport Transfer"/>
+            </focus-ctd-single-template>
+            <focus-ctd-cond attribute="page_load_status" operation="Equals">
+                <focus-ctd-cond-val value="success"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="travel_category" operation="Equals">
+                <focus-ctd-cond-val value="cabs"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="flight_search_widget_trip_type" operation="Equals">
+                <focus-ctd-cond-val value="oneway"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="city_field_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="date_field_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="traveller_selector_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="hotel_destination_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="train_station_selection_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="bus_source_destination_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="cab_service_type" operation="Equals">
+                <focus-ctd-cond-val value="airport_transfer"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="category_switching_status" operation="Equals">
+                <focus-ctd-cond-val value="success"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="footer_links_visibility" operation="Equals">
+                <focus-ctd-cond-val value="visible"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="footer_links_accessibility" operation="Equals">
+                <focus-ctd-cond-val value="accessible"/>
+            </focus-ctd-cond>
+        </focus-ctd-trigger>
+        <focus-ctd-trigger appliance="ALWAYS" is_or="false" name="test case description-1" negative="false" suppressNewLine="false" triggerType="Test_Case_Description">
+            <focus-ctd-single-template>
+                <focus-ctd-template text="Validate the MakeMyTrip home page functionality for cabs booking with airport transfer option."/>
+            </focus-ctd-single-template>
+            <focus-ctd-cond attribute="page_load_status" operation="Equals">
+                <focus-ctd-cond-val value="success"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="travel_category" operation="Equals">
+                <focus-ctd-cond-val value="cabs"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="flight_search_widget_trip_type" operation="Equals">
+                <focus-ctd-cond-val value="oneway"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="city_field_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="date_field_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="traveller_selector_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="hotel_destination_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="train_station_selection_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="bus_source_destination_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="cab_service_type" operation="Equals">
+                <focus-ctd-cond-val value="airport_transfer"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="category_switching_status" operation="Equals">
+                <focus-ctd-cond-val value="success"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="footer_links_visibility" operation="Equals">
+                <focus-ctd-cond-val value="visible"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="footer_links_accessibility" operation="Equals">
+                <focus-ctd-cond-val value="accessible"/>
+            </focus-ctd-cond>
+        </focus-ctd-trigger>
+        <focus-ctd-trigger appliance="ALWAYS" is_or="false" name="pre requisite-1" negative="false" suppressNewLine="false" triggerType="Preconditions">
+            <focus-ctd-single-template>
+                <focus-ctd-template text="User has internet access.&#10;Supported browser installed.&#10;Browser session launched.&#10;MakeMyTrip website is available."/>
+            </focus-ctd-single-template>
+            <focus-ctd-cond attribute="page_load_status" operation="Equals">
+                <focus-ctd-cond-val value="success"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="travel_category" operation="Equals">
+                <focus-ctd-cond-val value="cabs"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="flight_search_widget_trip_type" operation="Equals">
+                <focus-ctd-cond-val value="oneway"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="city_field_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="date_field_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="traveller_selector_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="hotel_destination_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="train_station_selection_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="bus_source_destination_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="cab_service_type" operation="Equals">
+                <focus-ctd-cond-val value="airport_transfer"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="category_switching_status" operation="Equals">
+                <focus-ctd-cond-val value="success"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="footer_links_visibility" operation="Equals">
+                <focus-ctd-cond-val value="visible"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="footer_links_accessibility" operation="Equals">
+                <focus-ctd-cond-val value="accessible"/>
+            </focus-ctd-cond>
+        </focus-ctd-trigger>
+        <focus-ctd-trigger appliance="ALWAYS" is_or="false" name="test data-1" negative="false" suppressNewLine="false" triggerType="Test_Data">
+            <focus-ctd-single-template>
+                <focus-ctd-template text="URL: https://www.makemytrip.com&#10;Travel Category: Cabs&#10;Cab Service Type: Airport Transfer&#10;City Details: Valid"/>
+            </focus-ctd-single-template>
+            <focus-ctd-cond attribute="page_load_status" operation="Equals">
+                <focus-ctd-cond-val value="success"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="travel_category" operation="Equals">
+                <focus-ctd-cond-val value="cabs"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="flight_search_widget_trip_type" operation="Equals">
+                <focus-ctd-cond-val value="oneway"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="city_field_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="date_field_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="traveller_selector_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="hotel_destination_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="train_station_selection_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="bus_source_destination_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="cab_service_type" operation="Equals">
+                <focus-ctd-cond-val value="airport_transfer"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="category_switching_status" operation="Equals">
+                <focus-ctd-cond-val value="success"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="footer_links_visibility" operation="Equals">
+                <focus-ctd-cond-val value="visible"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="footer_links_accessibility" operation="Equals">
+                <focus-ctd-cond-val value="accessible"/>
+            </focus-ctd-cond>
+        </focus-ctd-trigger>
+        <focus-ctd-trigger appliance="ALWAYS" is_or="false" name="test step-1" negative="false" suppressNewLine="false" triggerType="Test_Steps">
+            <focus-ctd-multiple-template>
+                <focus-ctd-multiple-template-testSteps>
+                    <focus-ctd-template text="Open a browser and navigate to https://www.makemytrip.com."/>
+                    <focus-ctd-template text="Wait for the page to load successfully."/>
+                    <focus-ctd-template text="Close any popups displayed on the home page."/>
+                    <focus-ctd-template text="Click on the 'Cabs' travel category."/>
+                    <focus-ctd-template text="Select 'Airport Transfer' as the cab service type."/>
+                    <focus-ctd-template text="Enter valid city details."/>
+                    <focus-ctd-template text="Click on the search button to initiate the cab search."/>
+                    <focus-ctd-template text="Scroll down to the footer section."/>
+                    <focus-ctd-template text="Verify the visibility and accessibility of the footer links."/>
+                </focus-ctd-multiple-template-testSteps>
+                <focus-ctd-multiple-template-expectedResults>
+                    <focus-ctd-template text="The MakeMyTrip home page is displayed."/>
+                    <focus-ctd-template text="The page loads successfully without any errors."/>
+                    <focus-ctd-template text="Popups are closed."/>
+                    <focus-ctd-template text="The 'Cabs' travel category is selected successfully and the cabs search widget is displayed."/>
+                    <focus-ctd-template text="The 'Airport Transfer' cab service type is selected successfully."/>
+                    <focus-ctd-template text="The city details are entered successfully without any validation errors."/>
+                    <focus-ctd-template text="The cab search is initiated successfully and relevant results are displayed."/>
+                    <focus-ctd-template text="The footer section is visible."/>
+                    <focus-ctd-template text="The footer links are visible and accessible."/>
+                </focus-ctd-multiple-template-expectedResults>
+                <focus-ctd-multiple-template-additionalInfo/>
+            </focus-ctd-multiple-template>
+            <focus-ctd-cond attribute="page_load_status" operation="Equals">
+                <focus-ctd-cond-val value="success"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="travel_category" operation="Equals">
+                <focus-ctd-cond-val value="cabs"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="flight_search_widget_trip_type" operation="Equals">
+                <focus-ctd-cond-val value="oneway"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="city_field_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="date_field_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="traveller_selector_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="hotel_destination_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="train_station_selection_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="bus_source_destination_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="cab_service_type" operation="Equals">
+                <focus-ctd-cond-val value="airport_transfer"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="category_switching_status" operation="Equals">
+                <focus-ctd-cond-val value="success"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="footer_links_visibility" operation="Equals">
+                <focus-ctd-cond-val value="visible"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="footer_links_accessibility" operation="Equals">
+                <focus-ctd-cond-val value="accessible"/>
+            </focus-ctd-cond>
+        </focus-ctd-trigger>
+        <focus-ctd-trigger appliance="ALWAYS" is_or="false" name="test case id-2" negative="false" suppressNewLine="false" triggerType="TEST_CASE_ID">
+            <focus-ctd-single-template>
+                <focus-ctd-template text="TC2"/>
+            </focus-ctd-single-template>
+            <focus-ctd-cond attribute="page_load_status" operation="Equals">
+                <focus-ctd-cond-val value="failure"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="travel_category" operation="Equals">
+                <focus-ctd-cond-val value="flights"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="flight_search_widget_trip_type" operation="Equals">
+                <focus-ctd-cond-val value="roundtrip"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="city_field_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="date_field_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="traveller_selector_validity" operation="Equals">
+                <focus-ctd-cond-val value="notapplicable"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="hotel_destination_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="train_station_selection_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="bus_source_destination_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="cab_service_type" operation="Equals">
+                <focus-ctd-cond-val value="outstation"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="category_switching_status" operation="Equals">
+                <focus-ctd-cond-val value="failure"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="footer_links_visibility" operation="Equals">
+                <focus-ctd-cond-val value="notvisible"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="footer_links_accessibility" operation="Equals">
+                <focus-ctd-cond-val value="notaccessible"/>
+            </focus-ctd-cond>
+        </focus-ctd-trigger>
+        <focus-ctd-trigger appliance="ALWAYS" is_or="false" name="testcase-2" negative="false" suppressNewLine="false" triggerType="Test_Case_Name">
+            <requirement ID="MakeMyTrip_HomePage_User_Story_1"/>
+            <focus-ctd-single-template>
+                <focus-ctd-template text="Validate MakeMyTrip Home Page Functionality with Page Load Failure and Flights Category"/>
+            </focus-ctd-single-template>
+            <focus-ctd-cond attribute="page_load_status" operation="Equals">
+                <focus-ctd-cond-val value="failure"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="travel_category" operation="Equals">
+                <focus-ctd-cond-val value="flights"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="flight_search_widget_trip_type" operation="Equals">
+                <focus-ctd-cond-val value="roundtrip"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="city_field_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="date_field_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="traveller_selector_validity" operation="Equals">
+                <focus-ctd-cond-val value="notapplicable"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="hotel_destination_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="train_station_selection_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="bus_source_destination_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="cab_service_type" operation="Equals">
+                <focus-ctd-cond-val value="outstation"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="category_switching_status" operation="Equals">
+                <focus-ctd-cond-val value="failure"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="footer_links_visibility" operation="Equals">
+                <focus-ctd-cond-val value="notvisible"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="footer_links_accessibility" operation="Equals">
+                <focus-ctd-cond-val value="notaccessible"/>
+            </focus-ctd-cond>
+        </focus-ctd-trigger>
+        <focus-ctd-trigger appliance="ALWAYS" is_or="false" name="test case description-2" negative="false" suppressNewLine="false" triggerType="Test_Case_Description">
+            <focus-ctd-single-template>
+                <focus-ctd-template text="Validate the MakeMyTrip home page functionality when the page load fails and the user navigates to the Flights category."/>
+            </focus-ctd-single-template>
+            <focus-ctd-cond attribute="page_load_status" operation="Equals">
+                <focus-ctd-cond-val value="failure"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="travel_category" operation="Equals">
+                <focus-ctd-cond-val value="flights"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="flight_search_widget_trip_type" operation="Equals">
+                <focus-ctd-cond-val value="roundtrip"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="city_field_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="date_field_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="traveller_selector_validity" operation="Equals">
+                <focus-ctd-cond-val value="notapplicable"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="hotel_destination_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="train_station_selection_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="bus_source_destination_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="cab_service_type" operation="Equals">
+                <focus-ctd-cond-val value="outstation"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="category_switching_status" operation="Equals">
+                <focus-ctd-cond-val value="failure"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="footer_links_visibility" operation="Equals">
+                <focus-ctd-cond-val value="notvisible"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="footer_links_accessibility" operation="Equals">
+                <focus-ctd-cond-val value="notaccessible"/>
+            </focus-ctd-cond>
+        </focus-ctd-trigger>
+        <focus-ctd-trigger appliance="ALWAYS" is_or="false" name="pre requisite-2" negative="false" suppressNewLine="false" triggerType="Preconditions">
+            <focus-ctd-single-template>
+                <focus-ctd-template text="User has internet access.&#10;Supported browser installed.&#10;Browser session launched.&#10;MakeMyTrip website is available."/>
+            </focus-ctd-single-template>
+            <focus-ctd-cond attribute="page_load_status" operation="Equals">
+                <focus-ctd-cond-val value="failure"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="travel_category" operation="Equals">
+                <focus-ctd-cond-val value="flights"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="flight_search_widget_trip_type" operation="Equals">
+                <focus-ctd-cond-val value="roundtrip"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="city_field_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="date_field_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="traveller_selector_validity" operation="Equals">
+                <focus-ctd-cond-val value="notapplicable"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="hotel_destination_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="train_station_selection_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="bus_source_destination_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="cab_service_type" operation="Equals">
+                <focus-ctd-cond-val value="outstation"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="category_switching_status" operation="Equals">
+                <focus-ctd-cond-val value="failure"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="footer_links_visibility" operation="Equals">
+                <focus-ctd-cond-val value="notvisible"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="footer_links_accessibility" operation="Equals">
+                <focus-ctd-cond-val value="notaccessible"/>
+            </focus-ctd-cond>
+        </focus-ctd-trigger>
+        <focus-ctd-trigger appliance="ALWAYS" is_or="false" name="test data-2" negative="false" suppressNewLine="false" triggerType="Test_Data">
+            <focus-ctd-single-template>
+                <focus-ctd-template text="URL: https://www.makemytrip.com&#10;Departure City: Delhi&#10;Arrival City: Mumbai&#10;Departure Date: Tomorrow's date&#10;Return Date: Next week's date"/>
+            </focus-ctd-single-template>
+            <focus-ctd-cond attribute="page_load_status" operation="Equals">
+                <focus-ctd-cond-val value="failure"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="travel_category" operation="Equals">
+                <focus-ctd-cond-val value="flights"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="flight_search_widget_trip_type" operation="Equals">
+                <focus-ctd-cond-val value="roundtrip"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="city_field_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="date_field_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="traveller_selector_validity" operation="Equals">
+                <focus-ctd-cond-val value="notapplicable"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="hotel_destination_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="train_station_selection_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="bus_source_destination_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="cab_service_type" operation="Equals">
+                <focus-ctd-cond-val value="outstation"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="category_switching_status" operation="Equals">
+                <focus-ctd-cond-val value="failure"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="footer_links_visibility" operation="Equals">
+                <focus-ctd-cond-val value="notvisible"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="footer_links_accessibility" operation="Equals">
+                <focus-ctd-cond-val value="notaccessible"/>
+            </focus-ctd-cond>
+        </focus-ctd-trigger>
+        <focus-ctd-trigger appliance="ALWAYS" is_or="false" name="test step-2" negative="false" suppressNewLine="false" triggerType="Test_Steps">
+            <focus-ctd-multiple-template>
+                <focus-ctd-multiple-template-testSteps>
+                    <focus-ctd-template text="Open a supported browser and navigate to https://www.makemytrip.com."/>
+                    <focus-ctd-template text="Press Enter to load the page."/>
+                    <focus-ctd-template text="Wait for the page to load and observe the failure."/>
+                    <focus-ctd-template text="Close any popups if displayed."/>
+                    <focus-ctd-template text="Verify the visibility of the Flights category."/>
+                    <focus-ctd-template text="Click on the Flights category."/>
+                    <focus-ctd-template text="Verify the trip type is set to RoundTrip."/>
+                    <focus-ctd-template text="Enter a valid city in the departure city field."/>
+                    <focus-ctd-template text="Enter a valid city in the arrival city field."/>
+                    <focus-ctd-template text="Select valid dates for departure and return."/>
+                    <focus-ctd-template text="Attempt to search for flights."/>
+                </focus-ctd-multiple-template-testSteps>
+                <focus-ctd-multiple-template-expectedResults>
+                    <focus-ctd-template text="The MakeMyTrip homepage starts loading."/>
+                    <focus-ctd-template text="The page load fails, displaying an error or failure message."/>
+                    <focus-ctd-template text="The page load failure is observed."/>
+                    <focus-ctd-template text="Any popups are closed."/>
+                    <focus-ctd-template text="The Flights category is visible."/>
+                    <focus-ctd-template text="The Flights search widget is displayed."/>
+                    <focus-ctd-template text="RoundTrip is selected as the trip type."/>
+                    <focus-ctd-template text="The departure city field is populated with the entered city."/>
+                    <focus-ctd-template text="The arrival city field is populated with the entered city."/>
+                    <focus-ctd-template text="The departure and return dates are selected."/>
+                    <focus-ctd-template text="An error message is displayed indicating the search cannot be completed due to page load failure."/>
+                </focus-ctd-multiple-template-expectedResults>
+                <focus-ctd-multiple-template-additionalInfo/>
+            </focus-ctd-multiple-template>
+            <focus-ctd-cond attribute="page_load_status" operation="Equals">
+                <focus-ctd-cond-val value="failure"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="travel_category" operation="Equals">
+                <focus-ctd-cond-val value="flights"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="flight_search_widget_trip_type" operation="Equals">
+                <focus-ctd-cond-val value="roundtrip"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="city_field_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="date_field_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="traveller_selector_validity" operation="Equals">
+                <focus-ctd-cond-val value="notapplicable"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="hotel_destination_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="train_station_selection_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="bus_source_destination_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="cab_service_type" operation="Equals">
+                <focus-ctd-cond-val value="outstation"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="category_switching_status" operation="Equals">
+                <focus-ctd-cond-val value="failure"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="footer_links_visibility" operation="Equals">
+                <focus-ctd-cond-val value="notvisible"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="footer_links_accessibility" operation="Equals">
+                <focus-ctd-cond-val value="notaccessible"/>
+            </focus-ctd-cond>
+        </focus-ctd-trigger>
+        <focus-ctd-trigger appliance="ALWAYS" is_or="false" name="test case id-3" negative="false" suppressNewLine="false" triggerType="TEST_CASE_ID">
+            <focus-ctd-single-template>
+                <focus-ctd-template text="TC3"/>
+            </focus-ctd-single-template>
+            <focus-ctd-cond attribute="page_load_status" operation="Equals">
+                <focus-ctd-cond-val value="failure"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="travel_category" operation="Equals">
+                <focus-ctd-cond-val value="buses"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="flight_search_widget_trip_type" operation="Equals">
+                <focus-ctd-cond-val value="multicity"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="city_field_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="date_field_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="traveller_selector_validity" operation="Equals">
+                <focus-ctd-cond-val value="notapplicable"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="hotel_destination_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="train_station_selection_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="bus_source_destination_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="cab_service_type" operation="Equals">
+                <focus-ctd-cond-val value="hourly_rental"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="category_switching_status" operation="Equals">
+                <focus-ctd-cond-val value="success"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="footer_links_visibility" operation="Equals">
+                <focus-ctd-cond-val value="visible"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="footer_links_accessibility" operation="Equals">
+                <focus-ctd-cond-val value="accessible"/>
+            </focus-ctd-cond>
+        </focus-ctd-trigger>
+        <focus-ctd-trigger appliance="ALWAYS" is_or="false" name="testcase-3" negative="false" suppressNewLine="false" triggerType="Test_Case_Name">
+            <requirement ID="MakeMyTrip_HomePage_User_Story_1"/>
+            <requirement ID="MakeMyTrip_HomePage_User_Story_2"/>
+            <requirement ID="MakeMyTrip_HomePage_User_Story_3"/>
+            <focus-ctd-single-template>
+                <focus-ctd-template text="Validate MakeMyTrip Home Page Functionality with Page Load Failure, Multicity Flight Search, and Hourly Rental Cab Service"/>
+            </focus-ctd-single-template>
+            <focus-ctd-cond attribute="page_load_status" operation="Equals">
+                <focus-ctd-cond-val value="failure"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="travel_category" operation="Equals">
+                <focus-ctd-cond-val value="buses"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="flight_search_widget_trip_type" operation="Equals">
+                <focus-ctd-cond-val value="multicity"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="city_field_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="date_field_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="traveller_selector_validity" operation="Equals">
+                <focus-ctd-cond-val value="notapplicable"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="hotel_destination_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="train_station_selection_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="bus_source_destination_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="cab_service_type" operation="Equals">
+                <focus-ctd-cond-val value="hourly_rental"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="category_switching_status" operation="Equals">
+                <focus-ctd-cond-val value="success"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="footer_links_visibility" operation="Equals">
+                <focus-ctd-cond-val value="visible"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="footer_links_accessibility" operation="Equals">
+                <focus-ctd-cond-val value="accessible"/>
+            </focus-ctd-cond>
+        </focus-ctd-trigger>
+        <focus-ctd-trigger appliance="ALWAYS" is_or="false" name="test case description-3" negative="false" suppressNewLine="false" triggerType="Test_Case_Description">
+            <focus-ctd-single-template>
+                <focus-ctd-template text="Validate the MakeMyTrip home page functionality and navigation when the page load status is failure, travel category is buses, and flight search widget trip type is multicity."/>
+            </focus-ctd-single-template>
+            <focus-ctd-cond attribute="page_load_status" operation="Equals">
+                <focus-ctd-cond-val value="failure"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="travel_category" operation="Equals">
+                <focus-ctd-cond-val value="buses"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="flight_search_widget_trip_type" operation="Equals">
+                <focus-ctd-cond-val value="multicity"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="city_field_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="date_field_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="traveller_selector_validity" operation="Equals">
+                <focus-ctd-cond-val value="notapplicable"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="hotel_destination_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="train_station_selection_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="bus_source_destination_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="cab_service_type" operation="Equals">
+                <focus-ctd-cond-val value="hourly_rental"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="category_switching_status" operation="Equals">
+                <focus-ctd-cond-val value="success"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="footer_links_visibility" operation="Equals">
+                <focus-ctd-cond-val value="visible"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="footer_links_accessibility" operation="Equals">
+                <focus-ctd-cond-val value="accessible"/>
+            </focus-ctd-cond>
+        </focus-ctd-trigger>
+        <focus-ctd-trigger appliance="ALWAYS" is_or="false" name="pre requisite-3" negative="false" suppressNewLine="false" triggerType="Preconditions">
+            <focus-ctd-single-template>
+                <focus-ctd-template text="User has internet access.&#10;Supported browser installed.&#10;Browser session launched.&#10;MakeMyTrip website is available."/>
+            </focus-ctd-single-template>
+            <focus-ctd-cond attribute="page_load_status" operation="Equals">
+                <focus-ctd-cond-val value="failure"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="travel_category" operation="Equals">
+                <focus-ctd-cond-val value="buses"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="flight_search_widget_trip_type" operation="Equals">
+                <focus-ctd-cond-val value="multicity"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="city_field_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="date_field_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="traveller_selector_validity" operation="Equals">
+                <focus-ctd-cond-val value="notapplicable"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="hotel_destination_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="train_station_selection_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="bus_source_destination_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="cab_service_type" operation="Equals">
+                <focus-ctd-cond-val value="hourly_rental"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="category_switching_status" operation="Equals">
+                <focus-ctd-cond-val value="success"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="footer_links_visibility" operation="Equals">
+                <focus-ctd-cond-val value="visible"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="footer_links_accessibility" operation="Equals">
+                <focus-ctd-cond-val value="accessible"/>
+            </focus-ctd-cond>
+        </focus-ctd-trigger>
+        <focus-ctd-trigger appliance="ALWAYS" is_or="false" name="test data-3" negative="false" suppressNewLine="false" triggerType="Test_Data">
+            <focus-ctd-single-template>
+                <focus-ctd-template text="URL: https://www.makemytrip.com&#10;Travel category: buses&#10;Flight search widget trip type: multicity&#10;City fields: valid&#10;Date fields: valid&#10;Bus source and destination fields: valid&#10;Cab service type: hourly_rental"/>
+            </focus-ctd-single-template>
+            <focus-ctd-cond attribute="page_load_status" operation="Equals">
+                <focus-ctd-cond-val value="failure"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="travel_category" operation="Equals">
+                <focus-ctd-cond-val value="buses"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="flight_search_widget_trip_type" operation="Equals">
+                <focus-ctd-cond-val value="multicity"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="city_field_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="date_field_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="traveller_selector_validity" operation="Equals">
+                <focus-ctd-cond-val value="notapplicable"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="hotel_destination_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="train_station_selection_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="bus_source_destination_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="cab_service_type" operation="Equals">
+                <focus-ctd-cond-val value="hourly_rental"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="category_switching_status" operation="Equals">
+                <focus-ctd-cond-val value="success"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="footer_links_visibility" operation="Equals">
+                <focus-ctd-cond-val value="visible"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="footer_links_accessibility" operation="Equals">
+                <focus-ctd-cond-val value="accessible"/>
+            </focus-ctd-cond>
+        </focus-ctd-trigger>
+        <focus-ctd-trigger appliance="ALWAYS" is_or="false" name="test step-3" negative="false" suppressNewLine="false" triggerType="Test_Steps">
+            <focus-ctd-multiple-template>
+                <focus-ctd-multiple-template-testSteps>
+                    <focus-ctd-template text="Open a browser and navigate to https://www.makemytrip.com."/>
+                    <focus-ctd-template text="Press Enter to load the MakeMyTrip home page."/>
+                    <focus-ctd-template text="Verify that the page load failure is handled and the content is displayed."/>
+                    <focus-ctd-template text="Close any popups if displayed."/>
+                    <focus-ctd-template text="Verify that the travel categories are displayed."/>
+                    <focus-ctd-template text="Switch to the buses travel category."/>
+                    <focus-ctd-template text="Verify that the bus source and destination fields are valid."/>
+                    <focus-ctd-template text="Switch to the flights travel category."/>
+                    <focus-ctd-template text="Verify that the flight search widget is displayed with the multicity trip type."/>
+                    <focus-ctd-template text="Enter valid city fields and valid dates in the flight search widget."/>
+                    <focus-ctd-template text="Switch to the cabs travel category."/>
+                    <focus-ctd-template text="Verify that the hourly rental cab service option is available."/>
+                    <focus-ctd-template text="Verify that the footer links are visible."/>
+                    <focus-ctd-template text="Verify that the footer links are accessible."/>
+                </focus-ctd-multiple-template-testSteps>
+                <focus-ctd-multiple-template-expectedResults>
+                    <focus-ctd-template text="The browser is opened with the MakeMyTrip URL."/>
+                    <focus-ctd-template text="The MakeMyTrip home page starts loading."/>
+                    <focus-ctd-template text="The page load failure is handled, and the content is displayed."/>
+                    <focus-ctd-template text="The popups are closed, and the home page content is visible."/>
+                    <focus-ctd-template text="The travel categories are displayed."/>
+                    <focus-ctd-template text="The buses travel category is successfully selected."/>
+                    <focus-ctd-template text="The bus source and destination fields are valid."/>
+                    <focus-ctd-template text="The flights travel category is successfully selected."/>
+                    <focus-ctd-template text="The flight search widget is displayed with the multicity trip type."/>
+                    <focus-ctd-template text="The city fields and dates are accepted as valid."/>
+                    <focus-ctd-template text="The cabs travel category is successfully selected."/>
+                    <focus-ctd-template text="The hourly rental cab service option is available."/>
+                    <focus-ctd-template text="The footer links are visible."/>
+                    <focus-ctd-template text="The footer links are accessible."/>
+                </focus-ctd-multiple-template-expectedResults>
+                <focus-ctd-multiple-template-additionalInfo/>
+            </focus-ctd-multiple-template>
+            <focus-ctd-cond attribute="page_load_status" operation="Equals">
+                <focus-ctd-cond-val value="failure"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="travel_category" operation="Equals">
+                <focus-ctd-cond-val value="buses"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="flight_search_widget_trip_type" operation="Equals">
+                <focus-ctd-cond-val value="multicity"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="city_field_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="date_field_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="traveller_selector_validity" operation="Equals">
+                <focus-ctd-cond-val value="notapplicable"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="hotel_destination_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="train_station_selection_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="bus_source_destination_validity" operation="Equals">
+                <focus-ctd-cond-val value="valid"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="cab_service_type" operation="Equals">
+                <focus-ctd-cond-val value="hourly_rental"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="category_switching_status" operation="Equals">
+                <focus-ctd-cond-val value="success"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="footer_links_visibility" operation="Equals">
+                <focus-ctd-cond-val value="visible"/>
+            </focus-ctd-cond>
+            <focus-ctd-cond attribute="footer_links_accessibility" operation="Equals">
+                <focus-ctd-cond-val value="accessible"/>
+            </focus-ctd-cond>
+        </focus-ctd-trigger>
+    </focus-ctd-decoration>
+    <defaultParentDetails parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername=""/>
+    <deactivates/>
+    <attrs-to-delete/>
+    <pool_comments>
+        <pool_comment key="8046d5ec-e8a4-438e-ba73-f060b8e4f27d" value="{&quot;name&quot;:&quot;travel_category&quot;,&quot;version&quot;:&quot;1&quot;}"/>
+        <pool_comment key="52e0fabc-d242-4954-9cbf-35736da8570f" value="{&quot;name&quot;:&quot;footer_links_accessibility&quot;,&quot;version&quot;:&quot;1&quot;}"/>
+        <pool_comment key="7a96ffd8-0e9e-4955-b422-e41b26495bce" value="{&quot;name&quot;:&quot;footer_links_visibility&quot;,&quot;version&quot;:&quot;1&quot;}"/>
+        <pool_comment key="e22bb942-e939-443d-b7f1-46333e96decc" value="{&quot;name&quot;:&quot;city_field_validity&quot;,&quot;version&quot;:&quot;1&quot;}"/>
+        <pool_comment key="ffc6bb30-8b2a-4a6b-9fa6-d8b7828e35c0" value="{&quot;name&quot;:&quot;category_switching_status&quot;,&quot;version&quot;:&quot;1&quot;}"/>
+        <pool_comment key="f3011362-50a2-4c85-a1fb-46bf1380b5c9" value="{&quot;name&quot;:&quot;page_load_status&quot;,&quot;version&quot;:&quot;1&quot;}"/>
+        <pool_comment key="556c0f84-e147-47ef-8b0a-56a1c17d31e8" value="{&quot;name&quot;:&quot;date_field_validity&quot;,&quot;version&quot;:&quot;1&quot;}"/>
+        <pool_comment key="ab5ca556-aebe-4f28-8c7c-b0b736c2c1cf" value="{&quot;name&quot;:&quot;traveller_selector_validity&quot;,&quot;version&quot;:&quot;1&quot;}"/>
+        <pool_comment key="4b948023-9cdb-4a0a-948c-97a913873523" value="{&quot;name&quot;:&quot;train_station_selection_validity&quot;,&quot;version&quot;:&quot;1&quot;}"/>
+        <pool_comment key="1a9419f2-f80b-435f-88a6-fcf4ca3f9b25" value="{&quot;name&quot;:&quot;hotel_destination_validity&quot;,&quot;version&quot;:&quot;1&quot;}"/>
+        <pool_comment key="95254fe0-0566-47fa-b9de-c2bc905e31d9" value="{&quot;name&quot;:&quot;cab_service_type&quot;,&quot;version&quot;:&quot;1&quot;}"/>
+        <pool_comment key="7c1e9b26-db58-48da-b6df-17facc80fb35" value="{&quot;name&quot;:&quot;flight_search_widget_trip_type&quot;,&quot;version&quot;:&quot;1&quot;}"/>
+        <pool_comment key="236d56bb-9d80-483f-a0b9-543911b3f5a1" value="{&quot;name&quot;:&quot;bus_source_destination_validity&quot;,&quot;version&quot;:&quot;1&quot;}"/>
+    </pool_comments>
+    <db-dependencies/>
+    <focus-ctd-model-sync>
+        <focus-ctd-model-sync-mult/>
+        <focus-ctd-model-sync-na/>
+    </focus-ctd-model-sync>
+</focus-model>
