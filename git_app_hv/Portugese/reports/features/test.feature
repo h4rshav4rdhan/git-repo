@@ -1,4 +1,4 @@
-@git_app_hv @1.1 @git_app_hv_grave @GenAI_generated
+@git_app_hv @1.1.1 @git_app_hv_grave @GenAI_generated
 Feature: testff
 Scenario: sdcsc
 Given I mouse hover on "$dfsdf$"
