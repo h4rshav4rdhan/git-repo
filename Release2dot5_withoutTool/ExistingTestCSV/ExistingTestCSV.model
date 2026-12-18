@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE focus-model [
+]>
+<!----><focus-model auxDataFilesFolder="" classifyAttributesEnabled="false" frea_ai_smart_comment="" inputOutput="false" manual="true">
+    <model-identification modelTag="@Release2dot5_withoutTool @7 @Release2dot5_withoutTool_Sample1 @sample">
+        <model-identification-field name="Application Name" partOfTag="true" value="Release2dot5_withoutTool"/>
+        <model-identification-field name="Application code version #" partOfTag="true" value="7"/>
+        <model-identification-field name="Application Function" partOfTag="true" value="Release2dot5_withoutTool_Sample1"/>
+        <model-identification-field name="Updated Reason" partOfTag="false" value="New Model"/>
+        <model-identification-field name="Created By" partOfTag="false" value="ankithap23"/>
+        <model-identification-field name="Created Date and Time" partOfTag="false" value="18 Dec 2026 10:45:19"/>
+        <model-identification-field name="Updated By" partOfTag="false" value="ankithap23"/>
+        <model-identification-field name="Updated Date and Time" partOfTag="false" value="18 Dec 2026 13:54:22"/>
+        <model-identification-field name="Application Sub Function" partOfTag="true" value="sample"/>
+        <model-identification-field name="Test Stage" partOfTag="false" value=""/>
+        <model-identification-field name="Criticality" partOfTag="false" value=""/>
+        <model-identification-field name="Project" partOfTag="false" value=""/>
+        <model-identification-field name="Epic" partOfTag="false" value=""/>
+        <model-identification-field name="Feature" partOfTag="false" value=""/>
+        <model-identification-field name="User Story" partOfTag="false" value=""/>
+        <model-identification-field name="Git Comments" partOfTag="false" value=""/>
+        <model-identification-field name="Use attribute pool" partOfTag="false" value="true"/>
+    </model-identification>
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="Application" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@Release2dot5_withoutTool @7 @Release2dot5_withoutTool_Sample1 @sample" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+        <value name="validInStock" neg-value="false" weight="1"/>
+        <value name="validOutOfStock" neg-value="false" weight="1"/>
+    </attribute>
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="testcsv" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@Release2dot5_withoutTool @7 @Release2dot5_withoutTool_Sample1 @sample" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+        <value name="FALSE" neg-value="false" weight="1"/>
+        <value name="TRUE" neg-value="false" weight="1"/>
+    </attribute>
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="testAttr2" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@Release2dot5_withoutTool @7 @Release2dot5_withoutTool_Sample1 @sample" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+        <value name="domestic" neg-value="false" weight="1"/>
+        <value name="foreign" neg-value="false" weight="1"/>
+    </attribute>
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="idn_claim$CLAIM_URIff" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@Release2dot5_withoutTool @7 @Release2dot5_withoutTool_Sample1 @sample" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+        <value name="scheme1" neg-value="false" weight="1"/>
+        <value name="scheme2" neg-value="false" weight="1"/>
+        <value name="scheme3" neg-value="false" weight="1"/>
+    </attribute>
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="Quotation" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@Release2dot5_withoutTool @7 @Release2dot5_withoutTool_Sample1 @sample" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+        <value name="oneMonth" neg-value="false" weight="1"/>
+        <value name="immediate" neg-value="false" weight="1"/>
+        <value name="oneWeek" neg-value="false" weight="1"/>
+    </attribute>
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="Model" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@Release2dot5_withoutTool @7 @Release2dot5_withoutTool_Sample1 @sample" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+        <value name="ground" neg-value="false" weight="1"/>
+        <value name="air" neg-value="false" weight="1"/>
+        <value name="sea" neg-value="false" weight="1"/>
+    </attribute>
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="CustomerCreditStatus" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@Release2dot5_withoutTool @7 @Release2dot5_withoutTool_Sample1 @sample" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+        <value name="denied" neg-value="false" weight="1"/>
+        <value name="approved" neg-value="false" weight="1"/>
+        <value name="unknown" neg-value="false" weight="1"/>
+    </attribute>
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="NewAttribute1" parentDetailsApplicationName="Release2dot5_withoutTool" parentDetailsFunctionality="Sample1" parentDetailsModel="ExistingTestCSV.model" parentDetailsModelTag="@Release2dot5_withoutTool @7 @Release2dot5_withoutTool_Sample1 @sample" parentDetailsPortfolio="Regression" parentDetailsTenantId="Sample" parentDetailsUsername="ankithap23" poolId="" revision="" type="STRING">
+        <value name="SmapleValue" neg-value="true" weight="1">
+            <requirement ID="Doc1.Req1"/>
+        </value>
+        <value name="SmapleValue_1" neg-value="false" weight="1">
+            <requirement ID="Doc1.Req1"/>
+        </value>
+        <requirement ID="Doc1.Req1"/>
+    </attribute>
+    <dont-care>
+        <attr-value attribute="NewAttribute1" value="SmapleValue"/>
+    </dont-care>
+    <negative-combination>
+        <attr-value attribute="NewAttribute1" value="SmapleValue"/>
+    </negative-combination>
+    <requirements-tracking-combination>
+        <attr-value attribute="NewAttribute1" value="SmapleValue"/>
+        <requirement ID="Doc1.Req1"/>
+    </requirements-tracking-combination>
+    <requirements-tracking-combination>
+        <attr-value attribute="NewAttribute1" value="SmapleValue_1"/>
+        <requirement ID="Doc1.Req1"/>
+    </requirements-tracking-combination>
+    <requirements-collection>
+        <requirement-node Ambiguity="" Complexity="Medium" DocumentName="Doc1" Keywords="" Ranking="0" RequirementDescription="" RequirementId="Req1" Restrictions=""/>
+    </requirements-collection>
+    <coverage-reqs-sets defaultCoverageRequirementsSet="ImportedModelRequirements">
+        <coverage-reqs-set description="Coverage Requirements from CartesianProductImporter" name="ImportedModelRequirements">
+            <coverage-req>
+                <attribute name="Application"/>
+                <attribute name="testcsv"/>
+                <attribute name="testAttr2"/>
+                <attribute name="idn_claim$CLAIM_URIff"/>
+                <attribute name="Quotation"/>
+                <attribute name="Model"/>
+                <attribute name="CustomerCreditStatus"/>
+                <coverage-goal coverage-goal-val="2"/>
+            </coverage-req>
+        </coverage-reqs-set>
+    </coverage-reqs-sets>
+    <neg-coverage-reqs-sets defaultCoverageRequirementsSet="SingleNegativeCoverageRequirementsSet" isAutoNegCoverageRequirements="true">
+        <coverage-reqs-set description="" name="SingleNegativeCoverageRequirementsSet">
+            <coverage-req>
+                <coverage-goal coverage-goal-val="1"/>
+                <negative-attribute-combination>
+                    <attribute name="NewAttribute1"/>
+                </negative-attribute-combination>
+            </coverage-req>
+        </coverage-reqs-set>
+    </neg-coverage-reqs-sets>
+    <focus-ctd-decoration decorationName="DefaultTestCaseNameDecoration" decorationType="testCaseName" isActiveDecoration="false"/>
+    <focus-ctd-decoration decorationName="DefaultFreeStyleDecoration" decorationType="freeStyle" isActiveDecoration="true"/>
+    <focus-ctd-decoration decorationName="DefaultCucumberDecoration" decorationType="cucumberDecoration" isActiveDecoration="false"/>
+    <focus-ctd-decoration decorationName="DefaultStructuredDecoration" decorationType="structuredDecoration" isActiveDecoration="false"/>
+    <defaultParentDetails parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername=""/>
+    <deactivates/>
+    <attrs-to-delete/>
+    <pool_comments/>
+    <db-dependencies/>
+    <focus-ctd-model-sync>
+        <focus-ctd-model-sync-mult/>
+        <focus-ctd-model-sync-na/>
+    </focus-ctd-model-sync>
+</focus-model>

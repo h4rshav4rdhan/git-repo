@@ -1,0 +1,13 @@
+﻿Application,testcsv,testAttr2,idn_claim$CLAIM_URIff,Quotation,Model,CustomerCreditStatus
+"validInStock","TRUE","domestic","scheme2","oneMonth","sea","denied"
+"validOutOfStock","TRUE","foreign","scheme1","immediate","ground","approved"
+"validInStock","FALSE","foreign","scheme3","oneWeek","air","unknown"
+"validOutOfStock","FALSE","domestic","scheme3","oneMonth","ground","denied"
+"validOutOfStock","FALSE","domestic","scheme2","oneWeek","air","approved"
+"validOutOfStock","FALSE","domestic","scheme1","immediate","sea","unknown"
+"validInStock","TRUE","foreign","scheme1","oneWeek","ground","denied"
+"validInStock","TRUE","foreign","scheme3","immediate","air","denied"
+"validInStock","TRUE","foreign","scheme1","oneMonth","air","approved"
+"validOutOfStock","TRUE","foreign","scheme2","oneMonth","ground","unknown"
+"validOutOfStock","FALSE","foreign","scheme3","oneWeek","sea","approved"
+"validOutOfStock","TRUE","foreign","scheme2","immediate","air","unknown"
