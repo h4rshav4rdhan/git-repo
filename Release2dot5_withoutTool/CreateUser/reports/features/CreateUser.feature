@@ -1,4 +1,4 @@
-﻿@Release2dot5_withoutTool @5.10 @Release2dot5_withoutTool_Sample1 @task
+@Release2dot5_withoutTool @5.10 @Release2dot5_withoutTool_Sample1 @task
 Feature: CreateUserModel.feature 
 Scenario: @Score_5
 Given I take screenshot
