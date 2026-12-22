@@ -2,15 +2,15 @@
 <!DOCTYPE focus-model [
 ]>
 <!--Model Created from Reqode--><focus-model auxDataFilesFolder="" classifyAttributesEnabled="false" frea_ai_smart_comment="" inputOutput="false" manual="true">
-    <model-identification modelTag="@git_app_hv @1.1 @git_app_hv_grave @GenAI_generated">
+    <model-identification modelTag="@git_app_hv @1.0 @git_app_hv_testing @GenAI_generated">
         <model-identification-field name="Application Name" partOfTag="true" value="git_app_hv"/>
-        <model-identification-field name="Application code version #" partOfTag="true" value="1.1"/>
-        <model-identification-field name="Application Function" partOfTag="true" value="git_app_hv_grave"/>
+        <model-identification-field name="Application code version #" partOfTag="true" value="1.0"/>
+        <model-identification-field name="Application Function" partOfTag="true" value="git_app_hv_testing"/>
         <model-identification-field name="Updated Reason" partOfTag="false" value="New Model"/>
         <model-identification-field name="Created By" partOfTag="false" value="rgtmp_devapriya.pal"/>
         <model-identification-field name="Created Date and Time" partOfTag="false" value="20 Mar 2026 05:56:43"/>
-        <model-identification-field name="Updated By" partOfTag="false" value="testuser31"/>
-        <model-identification-field name="Updated Date and Time" partOfTag="false" value="18 Dec 2026 09:18:46"/>
+        <model-identification-field name="Updated By" partOfTag="false" value="harsha.vardhan5"/>
+        <model-identification-field name="Updated Date and Time" partOfTag="false" value="22 Dec 2026 10:52:56"/>
         <model-identification-field name="Application Sub Function" partOfTag="true" value="GenAI_generated"/>
         <model-identification-field name="Test Stage" partOfTag="false" value=""/>
         <model-identification-field name="Criticality" partOfTag="false" value=""/>
@@ -18,66 +18,66 @@
         <model-identification-field name="Epic" partOfTag="false" value=""/>
         <model-identification-field name="Feature" partOfTag="false" value=""/>
         <model-identification-field name="User Story" partOfTag="false" value=""/>
-        <model-identification-field name="Git Comments" partOfTag="false" value=""/>
+        <model-identification-field name="Git Comments" partOfTag="false" value="testing from int new"/>
         <model-identification-field name="Use attribute pool" partOfTag="false" value="true"/>
     </model-identification>
-    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="invoice_type" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@git_app_hv @1.1 @git_app_hv_grave @GenAI_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="invoice_type" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@git_app_hv @1.0 @git_app_hv_testing @GenAI_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
         <value name="received" neg-value="false" weight="3"/>
         <requirement ID="Portugese_1"/>
     </attribute>
-    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="intermediary_part" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@git_app_hv @1.1 @git_app_hv_grave @GenAI_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="intermediary_part" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@git_app_hv @1.0 @git_app_hv_testing @GenAI_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
         <value name="edicom" neg-value="false" weight="1"/>
         <value name="not_edicom" neg-value="true" weight="1"/>
         <requirement ID="Portugese_1"/>
     </attribute>
-    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="invoice_currency" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@git_app_hv @1.1 @git_app_hv_grave @GenAI_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="invoice_currency" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@git_app_hv @1.0 @git_app_hv_testing @GenAI_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
         <value name="egp" neg-value="false" weight="1"/>
         <value name="eur" neg-value="false" weight="1"/>
         <value name="usd" neg-value="false" weight="1"/>
         <value name="not_egp" neg-value="true" weight="1"/>
         <requirement ID="Portugese_2"/>
     </attribute>
-    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="supplier_country" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@git_app_hv @1.1 @git_app_hv_grave @GenAI_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="supplier_country" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@git_app_hv @1.0 @git_app_hv_testing @GenAI_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
         <value name="eg" neg-value="false" weight="1"/>
         <value name="not_eg" neg-value="true" weight="1"/>
         <requirement ID="Portugese_2"/>
     </attribute>
-    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="company_code" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@git_app_hv @1.1 @git_app_hv_grave @GenAI_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="company_code" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@git_app_hv @1.0 @git_app_hv_testing @GenAI_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
         <value name="eg" neg-value="false" weight="1"/>
         <value name="not_eg" neg-value="true" weight="1"/>
         <requirement ID="Portugese_2"/>
     </attribute>
-    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="payment_currency" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@git_app_hv @1.1 @git_app_hv_grave @GenAI_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="payment_currency" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@git_app_hv @1.0 @git_app_hv_testing @GenAI_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
         <value name="egp" neg-value="false" weight="1"/>
         <value name="eur" neg-value="false" weight="1"/>
         <value name="usd" neg-value="false" weight="1"/>
         <value name="not_egp" neg-value="true" weight="1"/>
         <requirement ID="Portugese_2"/>
     </attribute>
-    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="payment_method" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@git_app_hv @1.1 @git_app_hv_grave @GenAI_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="payment_method" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@git_app_hv @1.0 @git_app_hv_testing @GenAI_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
         <value name="cash" neg-value="false" weight="1"/>
         <value name="bank_transfer" neg-value="false" weight="1"/>
         <value name="not_cash" neg-value="true" weight="1"/>
         <requirement ID="Portugese_3"/>
     </attribute>
-    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="document_status" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@git_app_hv @1.1 @git_app_hv_grave @GenAI_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="document_status" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@git_app_hv @1.0 @git_app_hv_testing @GenAI_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
         <value name="approved" neg-value="false" weight="1"/>
         <value name="not_approved" neg-value="true" weight="1"/>
         <requirement ID="Portugese_3"/>
     </attribute>
-    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="cash_advance" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@git_app_hv @1.1 @git_app_hv_grave @GenAI_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="cash_advance" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@git_app_hv @1.0 @git_app_hv_testing @GenAI_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
         <value name="yes" neg-value="false" weight="1"/>
         <value name="no" neg-value="false" weight="1"/>
         <value name="not_yes" neg-value="true" weight="1"/>
         <requirement ID="Portugese_3"/>
     </attribute>
-    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="receipt_available" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@git_app_hv @1.1 @git_app_hv_grave @GenAI_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="receipt_available" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@git_app_hv @1.0 @git_app_hv_testing @GenAI_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
         <value name="yes" neg-value="false" weight="1"/>
         <value name="no" neg-value="false" weight="1"/>
         <value name="not_yes" neg-value="true" weight="1"/>
         <requirement ID="Portugese_3"/>
     </attribute>
-    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="bank_name" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@git_app_hv @1.1 @git_app_hv_grave @GenAI_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="bank_name" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@git_app_hv @1.0 @git_app_hv_testing @GenAI_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
         <value name="bnp" neg-value="false" weight="1"/>
         <value name="citi_bank" neg-value="false" weight="1"/>
         <value name="commercial_international_bank" neg-value="false" weight="1"/>
@@ -92,7 +92,7 @@
         <value name="not_qnb" neg-value="true" weight="1"/>
         <requirement ID="Portugese_6"/>
     </attribute>
-    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="payment_file_format" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@git_app_hv @1.1 @git_app_hv_grave @GenAI_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
+    <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="payment_file_format" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@git_app_hv @1.0 @git_app_hv_testing @GenAI_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
         <value name="xml" neg-value="false" weight="1"/>
         <value name="mt101" neg-value="false" weight="1"/>
         <value name="not_xml" neg-value="true" weight="1"/>
@@ -358,20 +358,16 @@
                 <focus-ctd-template text="testff"/>
             </focus-ctd-single-template>
         </focus-ctd-trigger>
-        <focus-ctd-trigger appliance="FIRST_TEST" is_or="false" name="s1" negative="false" suppressNewLine="true" triggerType="Scenario">
+        <focus-ctd-trigger appliance="ALWAYS" is_or="false" name="s1" negative="false" suppressNewLine="false" triggerType="Scenario">
             <focus-ctd-single-template>
-                <focus-ctd-template text="tes"/>
+                <focus-ctd-template text="sdcsc"/>
             </focus-ctd-single-template>
-            <focus-ctd-cond attribute="invoice_type" operation="Equals">
-                <focus-ctd-cond-val value="received"/>
-            </focus-ctd-cond>
         </focus-ctd-trigger>
-        <focus-ctd-trigger appliance="ALWAYS" is_or="false" name="sp1" negative="false" suppressNewLine="false" triggerType="Steps">
+        <focus-ctd-trigger appliance="ALWAYS" is_or="false" name="step123" negative="false" suppressNewLine="false" triggerType="Steps">
             <focus-ctd-cucumber-steps-template>
-                <cucumber-step actionName="searchForOtpInSms" additionalInfo="~tg~" category="OTPCategory" stepType="Given">
-                    <focus-ctd-template text="I search for OTP in sms for mobile user &quot;{Email Match Pattern}&quot; and store in otp variable &quot;{Name Match Pattern}&quot;"/>
-                    <actionParameter data="&quot;{Email Match Pattern}&quot;" dataSource="RegularExpression"/>
-                    <actionParameter data="&quot;{Name Match Pattern}&quot;" dataSource="RegularExpression"/>
+                <cucumber-step actionName="mouseHover" additionalInfo="" category="ElementClickCategory" stepType="Given">
+                    <focus-ctd-template text="I mouse hover on &quot;$dfsdf$&quot;"/>
+                    <actionParameter data="&quot;$dfsdf$&quot;" dataSource="Variable"/>
                 </cucumber-step>
             </focus-ctd-cucumber-steps-template>
         </focus-ctd-trigger>
