@@ -10,7 +10,7 @@
         <model-identification-field name="Created By" partOfTag="false" value="rgtmp_devapriya.pal"/>
         <model-identification-field name="Created Date and Time" partOfTag="false" value="20 Mar 2026 05:56:43"/>
         <model-identification-field name="Updated By" partOfTag="false" value="harsha.vardhan5"/>
-        <model-identification-field name="Updated Date and Time" partOfTag="false" value="22 Dec 2026 11:21:30"/>
+        <model-identification-field name="Updated Date and Time" partOfTag="false" value="22 Dec 2026 11:30:52"/>
         <model-identification-field name="Application Sub Function" partOfTag="true" value="GenAI_generated"/>
         <model-identification-field name="Test Stage" partOfTag="false" value=""/>
         <model-identification-field name="Criticality" partOfTag="false" value=""/>
@@ -18,7 +18,7 @@
         <model-identification-field name="Epic" partOfTag="false" value=""/>
         <model-identification-field name="Feature" partOfTag="false" value=""/>
         <model-identification-field name="User Story" partOfTag="false" value=""/>
-        <model-identification-field name="Git Comments" partOfTag="false" value="commit via locally 123"/>
+        <model-identification-field name="Git Comments" partOfTag="false" value="12333"/>
         <model-identification-field name="Use attribute pool" partOfTag="false" value="true"/>
     </model-identification>
     <attribute attr_class="NONE" dependencies="false" description="" group="" iotype="NEITHER" name="invoice_type" parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="@git_app_hv @1.0 @git_app_hv_testing @GenAI_generated" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername="" poolId="" revision="" type="STRING">
