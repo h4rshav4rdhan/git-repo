@@ -1,0 +1,6 @@
+sequenceNo,scenario,objectName,objectValue,executedValue,keywordIdentifier,scope,frameLocatorsPriority
+0,Scenario: Login to SwagLabs Android,SwagL1_UserName,accessibilityId:test-Username,,6a3c207198528e5d549b49b0,application,
+1,Scenario: Login to SwagLabs Android,SwagL1_Password,accessibilityId:test-Password,,6a3c207198528e5d549b49b1,application,
+2,Scenario: Login to SwagLabs Android,SwagL1_UserName,accessibilityId:test-Username,,6a3c207198528e5d549b49b0,application,
+3,Scenario: Login to SwagLabs Android,SwagL1_Password,accessibilityId:test-Password,,6a3c207198528e5d549b49b1,application,
+4,Scenario: Login to SwagLabs Android,SwagL1_Login,accessibilityId:test-LOGIN,,6a3c207198528e5d549b49b2,application,
