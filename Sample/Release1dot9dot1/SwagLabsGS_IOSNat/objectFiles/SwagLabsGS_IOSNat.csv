@@ -1,0 +1,6 @@
+sequenceNo,scenario,objectName,objectValue,executedValue,keywordIdentifier,scope,frameLocatorsPriority
+0,Scenario: Login to SwagLabs iOS,SwagL_UserName,"xpath: //XCUIElementTypeTextField[@name=""test-Username""]",,6a3c270498528e5d549b49b9,application,
+1,Scenario: Login to SwagLabs iOS,SwagL_Password,accessibilityId:test-Password,,6a3c270498528e5d549b49ba,application,
+2,Scenario: Login to SwagLabs iOS,SwagL_UserName,"xpath: //XCUIElementTypeTextField[@name=""test-Username""]",,6a3c270498528e5d549b49b9,application,
+3,Scenario: Login to SwagLabs iOS,SwagL_Password,accessibilityId:test-Password,,6a3c270498528e5d549b49ba,application,
+4,Scenario: Login to SwagLabs iOS,SwagL_Login,accessibilityId:test-LOGIN,,6a3c270498528e5d549b49bb,application,
