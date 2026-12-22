@@ -1,0 +1,7 @@
+sequenceNo,scenario,objectName,objectValue,executedValue,keywordIdentifier,scope,frameLocatorsPriority
+0,Scenario: Upload a file by targeting the oj-file-picker element,OJ_FilePicker,xpath://oj-file-picker,,6b2a0a430944d2ec9640db7f,application,
+1,Scenario: Upload a file by targeting the oj-file-picker element,OJ_FilePicker,xpath://oj-file-picker,,6b2a0a430944d2ec9640db7f,application,
+2,Scenario: Upload a file by targeting the oj-file-picker element,OJ_SelectedFileName,"xpath://div[@id='parentContainer']/div[contains(.,'Selected files:')]",,6b2a0a430944d2ec9640db80,application,
+0,Scenario: Upload a file by targeting the drop zone inside the oj-file-picker,OJ_FilePicker_DropZone,"xpath://oj-file-picker//div[contains(@class,'oj-filepicker-dropzone')]",,6b2a0a430944d2ec9640db82,application,
+1,Scenario: Upload a file by targeting the drop zone inside the oj-file-picker,OJ_FilePicker_DropZone,"xpath://oj-file-picker//div[contains(@class,'oj-filepicker-dropzone')]",,6b2a0a430944d2ec9640db82,application,
+2,Scenario: Upload a file by targeting the drop zone inside the oj-file-picker,OJ_SelectedFileName,"xpath://div[@id='parentContainer']/div[contains(.,'Selected files:')]",,6b2a0a430944d2ec9640db80,application,
