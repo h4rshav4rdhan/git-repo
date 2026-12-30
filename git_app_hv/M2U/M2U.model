@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE focus-model [
+]>
+<!----><focus-model auxDataFilesFolder="" classifyAttributesEnabled="false" frea_ai_smart_comment="" inputOutput="false" manual="true">
+    <model-identification modelTag="@git_app_hv @1 @git_app_hv_grave @Tag2">
+        <model-identification-field name="Application Name" partOfTag="true" value="git_app_hv"/>
+        <model-identification-field name="Application code version #" partOfTag="true" value="1"/>
+        <model-identification-field name="Application Function" partOfTag="true" value="git_app_hv_grave"/>
+        <model-identification-field name="Updated Reason" partOfTag="false" value="New Model"/>
+        <model-identification-field name="Created By" partOfTag="false" value="testuser31"/>
+        <model-identification-field name="Created Date and Time" partOfTag="false" value="30 Dec 2026 06:31:59"/>
+        <model-identification-field name="Updated By" partOfTag="false" value="testuser31"/>
+        <model-identification-field name="Updated Date and Time" partOfTag="false" value="30 Dec 2026 07:04:37"/>
+        <model-identification-field name="Application Sub Function" partOfTag="true" value="Tag2"/>
+        <model-identification-field name="Test Stage" partOfTag="false" value=""/>
+        <model-identification-field name="Criticality" partOfTag="false" value=""/>
+        <model-identification-field name="Project" partOfTag="false" value=""/>
+        <model-identification-field name="Epic" partOfTag="false" value=""/>
+        <model-identification-field name="Feature" partOfTag="false" value=""/>
+        <model-identification-field name="User Story" partOfTag="false" value=""/>
+        <model-identification-field name="Git Comments" partOfTag="false" value=""/>
+        <model-identification-field name="Use attribute pool" partOfTag="false" value="true"/>
+    </model-identification>
+    <coverage-reqs-sets/>
+    <neg-coverage-reqs-sets defaultCoverageRequirementsSet="SingleNegativeCoverageRequirementsSet" isAutoNegCoverageRequirements="true">
+        <coverage-reqs-set description="" name="SingleNegativeCoverageRequirementsSet"/>
+    </neg-coverage-reqs-sets>
+    <focus-ctd-decoration decorationName="Web" decorationType="cucumberDecoration" isActiveDecoration="true">
+        <focus-ctd-trigger appliance="FIRST_TEST" is_or="false" name="M2U" negative="false" suppressNewLine="false" triggerType="Feature">
+            <focus-ctd-single-template>
+                <focus-ctd-template text="M2U"/>
+            </focus-ctd-single-template>
+        </focus-ctd-trigger>
+        <focus-ctd-trigger appliance="ALWAYS" is_or="false" name="scm2u" negative="false" suppressNewLine="false" triggerType="Scenario">
+            <focus-ctd-single-template>
+                <focus-ctd-template text="test m2U"/>
+            </focus-ctd-single-template>
+        </focus-ctd-trigger>
+        <focus-ctd-trigger appliance="ALWAYS" is_or="false" name="stm2u" negative="false" suppressNewLine="false" triggerType="Steps">
+            <focus-ctd-cucumber-steps-template>
+                <cucumber-step actionName="validateElementWithPartialTextNotPresent" additionalInfo="~tg~" category="ValidationCategory" stepType="Given">
+                    <focus-ctd-template text="&quot;a&quot; should not have partial text as &quot;b&quot;"/>
+                    <actionParameter data="&quot;a&quot;" dataSource="Literal"/>
+                    <actionParameter data="&quot;b&quot;" dataSource="Literal"/>
+                </cucumber-step>
+            </focus-ctd-cucumber-steps-template>
+        </focus-ctd-trigger>
+    </focus-ctd-decoration>
+    <focus-ctd-decoration decorationName="DefaultTestCaseNameDecoration" decorationType="testCaseName" isActiveDecoration="false"/>
+    <focus-ctd-decoration decorationName="DefaultFreeStyleDecoration" decorationType="freeStyle" isActiveDecoration="false"/>
+    <focus-ctd-decoration decorationName="DefaultCucumberDecoration" decorationType="cucumberDecoration" isActiveDecoration="false"/>
+    <focus-ctd-decoration decorationName="DefaultStructuredDecoration" decorationType="structuredDecoration" isActiveDecoration="false"/>
+    <defaultParentDetails parentDetailsApplicationName="" parentDetailsFunctionality="" parentDetailsModel="" parentDetailsModelTag="" parentDetailsPortfolio="" parentDetailsTenantId="" parentDetailsUsername=""/>
+    <deactivates/>
+    <attrs-to-delete/>
+    <pool_comments/>
+    <db-dependencies/>
+    <focus-ctd-model-sync>
+        <focus-ctd-model-sync-mult/>
+        <focus-ctd-model-sync-na/>
+    </focus-ctd-model-sync>
+</focus-model>
